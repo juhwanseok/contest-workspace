@@ -1,0 +1,172 @@
+{
+  "transport": "local Streamable HTTP, separate MCP session per call",
+  "sdk_version": "1.30.0",
+  "source": {
+    "report": "02_제출물/ShopPulse_MCP_기획서_초안.md",
+    "csv": "실험/results/benchmark_per_store.csv",
+    "data_kind": "original output of the ShopPulse synthetic benchmark"
+  },
+  "genuine": {
+    "results": [
+      {
+        "claim_index": 1,
+        "quote": "30개 점포×90일 벤치마크",
+        "location": {
+          "line": 15,
+          "column": 195
+        },
+        "status": "match",
+        "reason": null,
+        "formula": {
+          "metric": "count",
+          "filters": {}
+        },
+        "selected_rows": 30,
+        "denominator_rows": null,
+        "selected_csv_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "denominator_csv_lines": null,
+        "reported_value": "30",
+        "expected_value": "30",
+        "difference": "0",
+        "raw_value": "30",
+        "unit": "number",
+        "decimals": 0
+      },
+      {
+        "claim_index": 2,
+        "quote": "**10.0%** (",
+        "location": {
+          "line": 146,
+          "column": 45
+        },
+        "status": "match",
+        "reason": null,
+        "formula": {
+          "metric": "ratio",
+          "filters": {
+            "shoppulse_detected": "True"
+          },
+          "denominator_filters": {
+            "true_fault_type": "normal"
+          }
+        },
+        "selected_rows": 1,
+        "denominator_rows": 10,
+        "selected_csv_lines": [
+          3
+        ],
+        "denominator_csv_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "reported_value": "10.0",
+        "expected_value": "10.0",
+        "difference": "0.0",
+        "raw_value": "10",
+        "unit": "percent",
+        "decimals": 1
+      }
+    ],
+    "summary": {
+      "match": 2,
+      "mismatch": 0,
+      "needs_review": 0
+    },
+    "batch_error": null
+  },
+  "controlled_mismatch": {
+    "claim_index": 2,
+    "quote": "**11.0%** (",
+    "location": {
+      "line": 146,
+      "column": 45
+    },
+    "status": "mismatch",
+    "reason": null,
+    "formula": {
+      "metric": "ratio",
+      "filters": {
+        "shoppulse_detected": "True"
+      },
+      "denominator_filters": {
+        "true_fault_type": "normal"
+      }
+    },
+    "selected_rows": 1,
+    "denominator_rows": 10,
+    "selected_csv_lines": [
+      3
+    ],
+    "denominator_csv_lines": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "reported_value": "11.0",
+    "expected_value": "10.0",
+    "difference": "1.0",
+    "raw_value": "10",
+    "unit": "percent",
+    "decimals": 1
+  },
+  "unconfirmed_denominator": {
+    "claim_index": 2,
+    "quote": "**10.0%** (",
+    "location": {
+      "line": 146,
+      "column": 45
+    },
+    "status": "needs_review",
+    "reason": "분모 조건 항목을 명시해 주세요. 전체 행을 뜻할 때는 빈 조건을 지정합니다.",
+    "formula": null,
+    "selected_rows": null,
+    "denominator_rows": null,
+    "selected_csv_lines": null,
+    "denominator_csv_lines": null,
+    "reported_value": "10.0",
+    "expected_value": null,
+    "difference": null,
+    "raw_value": null,
+    "unit": "percent",
+    "decimals": 1
+  },
+  "repeat_sessions": 10,
+  "identical_results": 10,
+  "genuine_result_sha256": "fdebfe6de73844b904bfaa1ac7a40516341c86e558c051125d8d908f195eb713"
+}

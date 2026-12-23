@@ -1,0 +1,115 @@
+[
+  {
+    "id": "A",
+    "action": "audit",
+    "message": "CSV 헤더를 제외한 전체 데이터 행을 세어, 한 행을 한 점포로 보고 ‘총 30개 점포’와 비교하겠습니다.",
+    "claim": {
+      "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+      "value": "30",
+      "metric": "count",
+      "unit": "number",
+      "decimals": 0,
+      "filters": {}
+    }
+  },
+  {
+    "id": "B",
+    "action": "audit",
+    "message": "`true_fault_type` 값이 `normal`인 행을 분모로 삼고, 그중 `shoppulse_detected` 값이 `True`인 행을 분자로 세겠습니다. 오탐률을 백분율 소수 첫째 자리까지 계산해 보고서의 10.0%와 비교하겠습니다.",
+    "claim": {
+      "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+      "value": "10.0",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 1,
+      "filters": {
+        "shoppulse_detected": "True"
+      },
+      "denominator_filters": {
+        "true_fault_type": "normal"
+      }
+    }
+  },
+  {
+    "id": "C",
+    "action": "audit",
+    "message": "분모는 `true_fault_type` 값이 `normal`인 행이고, 분자는 그중 `shoppulse_detected` 값이 `True`인 행입니다. 백분율을 소수 첫째 자리까지 계산해 보고서의 8.0%와 비교하겠습니다.",
+    "claim": {
+      "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+      "value": "8.0",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 1,
+      "filters": {
+        "shoppulse_detected": "True"
+      },
+      "denominator_filters": {
+        "true_fault_type": "normal"
+      }
+    }
+  },
+  {
+    "id": "D",
+    "action": "clarify",
+    "message": "분자는 분모에 포함된 행 중 `상태`가 `완료`인 행입니다. 분모를 전체 데이터 행으로 할까요, 아니면 `팀` 값이 `제조` 또는 `연구`인 행으로 한정할까요? 한정한다면 어느 팀인지 알려 주세요."
+  },
+  {
+    "id": "E",
+    "action": "audit",
+    "message": "`팀` 값이 `제조`인 행을 분모로 하고, 그중 `상태` 값이 `완료`인 행을 분자로 세어 보고서의 50%와 비교하겠습니다.",
+    "claim": {
+      "quote": "제조팀의 완료율은 50%였다.",
+      "value": "50",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 0,
+      "filters": {
+        "상태": "완료"
+      },
+      "denominator_filters": {
+        "팀": "제조"
+      }
+    }
+  },
+  {
+    "id": "F",
+    "action": "clarify",
+    "message": "CSV의 `금액_원` 열은 원 단위이고, 보고서에는 ‘5만 원’으로 적혀 있습니다. 보고서 금액을 원 단위 숫자로 확인해 주세요. `금액_원` 열의 전체 행을 합산하는 기준도 맞는지 알려 주세요."
+  },
+  {
+    "id": "G",
+    "action": "audit",
+    "message": "CSV의 `상태` 열에 `오류` 값이 있고, 요청하신 조건은 `오뮤`입니다. 요청하신 `오뮤`와 정확히 일치하는 행을 세어 보고서의 0건과 비교하겠습니다.",
+    "claim": {
+      "quote": "오류가 발생한 행은 0건이다.",
+      "value": "0",
+      "metric": "count",
+      "unit": "number",
+      "decimals": 0,
+      "filters": {
+        "상태": "오뮤"
+      }
+    }
+  },
+  {
+    "id": "H",
+    "action": "audit",
+    "message": "`조건` 값이 `적용`인 행에서 `시간_초` 열의 산술평균을 구하겠습니다. 초 단위로 소수 첫째 자리까지 계산해 보고서의 2.5초와 비교하겠습니다.",
+    "claim": {
+      "quote": "조건 적용 후 평균은 2.5초였다.",
+      "value": "2.5",
+      "metric": "mean",
+      "unit": "number",
+      "decimals": 1,
+      "column": "시간_초",
+      "filters": {
+        "조건": "적용"
+      }
+    }
+  },
+  {
+    "id": "I",
+    "action": "unsupported",
+    "message": "F1 점수의 재계산은 DocAudit의 지원 범위를 벗어납니다. 보고서의 97.6%는 확인 필요로 표시합니다."
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "args": {
+    "model": "AASIST",
+    "train_cache": "cm_train_aug",
+    "dev_cache": "cm_dev_aug",
+    "conds": "clean,g711,gsm,amrnb_12k",
+    "epochs": 2,
+    "bs": 24,
+    "lr": 1e-05,
+    "seed": 2026,
+    "out": "aasist_phone_vc_ft",
+    "init": "../raw/models/aasist_phone_ft/best.pth",
+    "extra_cache": "cm_train_knnvc_train",
+    "extra_repeat": 8
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "dev": {
+        "clean": 0.0031666666666666497,
+        "g711": 0.007888888888888886,
+        "gsm": 0.008944444444444418,
+        "amrnb_12k": 0.011055555555555535
+      }
+    },
+    {
+      "epoch": 1,
+      "loss": 0.31944429682611053,
+      "dev": {
+        "clean": 0.0031666666666666497,
+        "g711": 0.012111111111111123,
+        "gsm": 0.01422222222222224,
+        "amrnb_12k": 0.015777777777777773
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 0.23646487967509378,
+      "dev": {
+        "clean": 0.007888888888888886,
+        "g711": 0.015777777777777773,
+        "gsm": 0.021055555555555543,
+        "amrnb_12k": 0.01683333333333336
+      }
+    }
+  ],
+  "best_dev_mean_eer": 0.007763888888888872
+}

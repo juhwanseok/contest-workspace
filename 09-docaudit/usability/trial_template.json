@@ -1,0 +1,75 @@
+{
+  "participant_id": null,
+  "evidence_kind": null,
+  "assignment": null,
+  "sessions": [
+    {
+      "position": 1,
+      "mode": null,
+      "task": null,
+      "elapsed_s": null,
+      "environment": null,
+      "notes": null,
+      "answers": [
+        {
+          "item": 1,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        },
+        {
+          "item": 2,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        },
+        {
+          "item": 3,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "mode": null,
+      "task": null,
+      "elapsed_s": null,
+      "environment": null,
+      "notes": null,
+      "answers": [
+        {
+          "item": 1,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        },
+        {
+          "item": 2,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        },
+        {
+          "item": 3,
+          "status": null,
+          "expected_value": null,
+          "condition": null,
+          "phase": null,
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

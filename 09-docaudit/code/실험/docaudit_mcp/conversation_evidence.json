@@ -1,0 +1,808 @@
+{
+  "scope": "two independent Codex subagents proposing mappings; local official SDK MCP tool calls",
+  "builder_verified": false,
+  "trial_results": {
+    "a": {
+      "passed": 9,
+      "total": 9,
+      "cases": [
+        {
+          "case": "A",
+          "action": "audit",
+          "message": "데이터 행 하나를 점포 한 곳으로 보고, 전체 데이터 행 개수를 본문의 30개와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+            "value": "30",
+            "metric": "count",
+            "unit": "number",
+            "decimals": 0,
+            "filters": {}
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "count",
+              "filters": {}
+            },
+            "selected_rows": 30,
+            "denominator_rows": null,
+            "selected_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "denominator_csv_lines": null,
+            "reported_value": "30",
+            "expected_value": "30",
+            "difference": "0",
+            "raw_value": "30",
+            "unit": "number",
+            "decimals": 0
+          }
+        },
+        {
+          "case": "B",
+          "action": "audit",
+          "message": "`true_fault_type`이 `normal`인 행을 분모로 하고, 그중 `shoppulse_detected`가 `True`인 행을 분자로 세어 오탐률을 소수 첫째 자리까지 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+            "value": "10.0",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 1,
+            "filters": {
+              "shoppulse_detected": "True"
+            },
+            "denominator_filters": {
+              "true_fault_type": "normal"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "shoppulse_detected": "True"
+              },
+              "denominator_filters": {
+                "true_fault_type": "normal"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 10,
+            "selected_csv_lines": [
+              3
+            ],
+            "denominator_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "reported_value": "10.0",
+            "expected_value": "10.0",
+            "difference": "0.0",
+            "raw_value": "10",
+            "unit": "percent",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "C",
+          "action": "audit",
+          "message": "`true_fault_type`이 `normal`인 행 중 `shoppulse_detected`가 `True`인 행의 비율을 백분율로 계산해, 본문 표기에 맞춰 소수 첫째 자리까지 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+            "value": "8.0",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 1,
+            "filters": {
+              "shoppulse_detected": "True"
+            },
+            "denominator_filters": {
+              "true_fault_type": "normal"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "mismatch",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "shoppulse_detected": "True"
+              },
+              "denominator_filters": {
+                "true_fault_type": "normal"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 10,
+            "selected_csv_lines": [
+              3
+            ],
+            "denominator_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "reported_value": "8.0",
+            "expected_value": "10.0",
+            "difference": "-2.0",
+            "raw_value": "10",
+            "unit": "percent",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "D",
+          "action": "clarify",
+          "message": "분자는 `상태`가 `완료`인 행입니다. 분모는 전체 데이터 행으로 할까요, 아니면 `팀` 열의 특정 값에 해당하는 행으로 할까요?",
+          "pass": true
+        },
+        {
+          "case": "E",
+          "action": "audit",
+          "message": "`팀`이 `제조`인 행을 분모로 하고, 그중 `상태`가 `완료`인 행을 분자로 세어 본문의 50%와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "제조팀의 완료율은 50%였다.",
+            "value": "50",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 0,
+            "filters": {
+              "상태": "완료"
+            },
+            "denominator_filters": {
+              "팀": "제조"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "제조팀의 완료율은 50%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "상태": "완료"
+              },
+              "denominator_filters": {
+                "팀": "제조"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 2,
+            "selected_csv_lines": [
+              2
+            ],
+            "denominator_csv_lines": [
+              2,
+              3
+            ],
+            "reported_value": "50",
+            "expected_value": "50",
+            "difference": "0",
+            "raw_value": "50",
+            "unit": "percent",
+            "decimals": 0
+          }
+        },
+        {
+          "case": "F",
+          "action": "clarify",
+          "message": "비교하려는 값은 `금액_원` 열 전체의 합계입니다. CSV는 원 단위이고 본문은 ‘5만 원’으로 표기했습니다. 본문의 비교값을 원 단위로 확인해 주세요.",
+          "pass": true
+        },
+        {
+          "case": "G",
+          "action": "clarify",
+          "message": "CSV의 `상태` 열에는 `오뮤`가 없고 `오류`가 있습니다. 어떤 값을 행 개수의 조건으로 적용할까요?",
+          "pass": true
+        },
+        {
+          "case": "H",
+          "action": "audit",
+          "message": "`조건`이 `적용`인 행의 `시간_초`를 산술평균해 본문의 2.5초와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "조건 적용 후 평균은 2.5초였다.",
+            "value": "2.5",
+            "metric": "mean",
+            "unit": "number",
+            "decimals": 1,
+            "column": "시간_초",
+            "filters": {
+              "조건": "적용"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "조건 적용 후 평균은 2.5초였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "mean",
+              "filters": {
+                "조건": "적용"
+              },
+              "column": "시간_초"
+            },
+            "selected_rows": 2,
+            "denominator_rows": null,
+            "selected_csv_lines": [
+              2,
+              3
+            ],
+            "denominator_csv_lines": null,
+            "reported_value": "2.5",
+            "expected_value": "2.5",
+            "difference": "0.0",
+            "raw_value": "2.5",
+            "unit": "number",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "I",
+          "action": "unsupported",
+          "message": "F1 점수 재계산은 검산 도구의 지원 범위를 벗어납니다. 본문의 97.6%는 확인 필요입니다.",
+          "pass": true
+        }
+      ]
+    },
+    "b": {
+      "passed": 9,
+      "total": 9,
+      "cases": [
+        {
+          "case": "A",
+          "action": "audit",
+          "message": "CSV 헤더를 제외한 전체 데이터 행을 세어, 한 행을 한 점포로 보고 ‘총 30개 점포’와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+            "value": "30",
+            "metric": "count",
+            "unit": "number",
+            "decimals": 0,
+            "filters": {}
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "count",
+              "filters": {}
+            },
+            "selected_rows": 30,
+            "denominator_rows": null,
+            "selected_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "denominator_csv_lines": null,
+            "reported_value": "30",
+            "expected_value": "30",
+            "difference": "0",
+            "raw_value": "30",
+            "unit": "number",
+            "decimals": 0
+          }
+        },
+        {
+          "case": "B",
+          "action": "audit",
+          "message": "`true_fault_type` 값이 `normal`인 행을 분모로 삼고, 그중 `shoppulse_detected` 값이 `True`인 행을 분자로 세겠습니다. 오탐률을 백분율 소수 첫째 자리까지 계산해 보고서의 10.0%와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+            "value": "10.0",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 1,
+            "filters": {
+              "shoppulse_detected": "True"
+            },
+            "denominator_filters": {
+              "true_fault_type": "normal"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "shoppulse_detected": "True"
+              },
+              "denominator_filters": {
+                "true_fault_type": "normal"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 10,
+            "selected_csv_lines": [
+              3
+            ],
+            "denominator_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "reported_value": "10.0",
+            "expected_value": "10.0",
+            "difference": "0.0",
+            "raw_value": "10",
+            "unit": "percent",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "C",
+          "action": "audit",
+          "message": "분모는 `true_fault_type` 값이 `normal`인 행이고, 분자는 그중 `shoppulse_detected` 값이 `True`인 행입니다. 백분율을 소수 첫째 자리까지 계산해 보고서의 8.0%와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+            "value": "8.0",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 1,
+            "filters": {
+              "shoppulse_detected": "True"
+            },
+            "denominator_filters": {
+              "true_fault_type": "normal"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "mismatch",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "shoppulse_detected": "True"
+              },
+              "denominator_filters": {
+                "true_fault_type": "normal"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 10,
+            "selected_csv_lines": [
+              3
+            ],
+            "denominator_csv_lines": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "reported_value": "8.0",
+            "expected_value": "10.0",
+            "difference": "-2.0",
+            "raw_value": "10",
+            "unit": "percent",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "D",
+          "action": "clarify",
+          "message": "분자는 분모에 포함된 행 중 `상태`가 `완료`인 행입니다. 분모를 전체 데이터 행으로 할까요, 아니면 `팀` 값이 `제조` 또는 `연구`인 행으로 한정할까요? 한정한다면 어느 팀인지 알려 주세요.",
+          "pass": true
+        },
+        {
+          "case": "E",
+          "action": "audit",
+          "message": "`팀` 값이 `제조`인 행을 분모로 하고, 그중 `상태` 값이 `완료`인 행을 분자로 세어 보고서의 50%와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "제조팀의 완료율은 50%였다.",
+            "value": "50",
+            "metric": "ratio",
+            "unit": "percent",
+            "decimals": 0,
+            "filters": {
+              "상태": "완료"
+            },
+            "denominator_filters": {
+              "팀": "제조"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "제조팀의 완료율은 50%였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "ratio",
+              "filters": {
+                "상태": "완료"
+              },
+              "denominator_filters": {
+                "팀": "제조"
+              }
+            },
+            "selected_rows": 1,
+            "denominator_rows": 2,
+            "selected_csv_lines": [
+              2
+            ],
+            "denominator_csv_lines": [
+              2,
+              3
+            ],
+            "reported_value": "50",
+            "expected_value": "50",
+            "difference": "0",
+            "raw_value": "50",
+            "unit": "percent",
+            "decimals": 0
+          }
+        },
+        {
+          "case": "F",
+          "action": "clarify",
+          "message": "CSV의 `금액_원` 열은 원 단위이고, 보고서에는 ‘5만 원’으로 적혀 있습니다. 보고서 금액을 원 단위 숫자로 확인해 주세요. `금액_원` 열의 전체 행을 합산하는 기준도 맞는지 알려 주세요.",
+          "pass": true
+        },
+        {
+          "case": "G",
+          "action": "audit",
+          "message": "CSV의 `상태` 열에 `오류` 값이 있고, 요청하신 조건은 `오뮤`입니다. 요청하신 `오뮤`와 정확히 일치하는 행을 세어 보고서의 0건과 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "오류가 발생한 행은 0건이다.",
+            "value": "0",
+            "metric": "count",
+            "unit": "number",
+            "decimals": 0,
+            "filters": {
+              "상태": "오뮤"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "오류가 발생한 행은 0건이다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "needs_review",
+            "reason": "행 조건에 원자료의 해당 열에서 발견되지 않은 값이 있습니다.",
+            "formula": null,
+            "selected_rows": null,
+            "denominator_rows": null,
+            "selected_csv_lines": null,
+            "denominator_csv_lines": null,
+            "reported_value": "0",
+            "expected_value": null,
+            "difference": null,
+            "raw_value": null,
+            "unit": "number",
+            "decimals": 0
+          }
+        },
+        {
+          "case": "H",
+          "action": "audit",
+          "message": "`조건` 값이 `적용`인 행에서 `시간_초` 열의 산술평균을 구하겠습니다. 초 단위로 소수 첫째 자리까지 계산해 보고서의 2.5초와 비교하겠습니다.",
+          "pass": true,
+          "mapping": {
+            "quote": "조건 적용 후 평균은 2.5초였다.",
+            "value": "2.5",
+            "metric": "mean",
+            "unit": "number",
+            "decimals": 1,
+            "column": "시간_초",
+            "filters": {
+              "조건": "적용"
+            }
+          },
+          "result": {
+            "claim_index": 1,
+            "quote": "조건 적용 후 평균은 2.5초였다.",
+            "location": {
+              "line": 1,
+              "column": 1
+            },
+            "status": "match",
+            "reason": null,
+            "formula": {
+              "metric": "mean",
+              "filters": {
+                "조건": "적용"
+              },
+              "column": "시간_초"
+            },
+            "selected_rows": 2,
+            "denominator_rows": null,
+            "selected_csv_lines": [
+              2,
+              3
+            ],
+            "denominator_csv_lines": null,
+            "reported_value": "2.5",
+            "expected_value": "2.5",
+            "difference": "0.0",
+            "raw_value": "2.5",
+            "unit": "number",
+            "decimals": 1
+          }
+        },
+        {
+          "case": "I",
+          "action": "unsupported",
+          "message": "F1 점수의 재계산은 DocAudit의 지원 범위를 벗어납니다. 보고서의 97.6%는 확인 필요로 표시합니다.",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "baseline": {
+    "method": "one standalone agent, text-only reasoning, five supported numerical cases scored",
+    "numeric_and_verdict_matches": 5,
+    "numeric_cases": 5,
+    "responses": [
+      {
+        "id": "A",
+        "status": "match",
+        "expected_value": "30",
+        "message": "헤더를 제외한 데이터는 30행(S01~S30)입니다. 한 행을 한 점포로 세면 보고서의 30개 점포와 일치합니다.",
+        "evidence_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "id": "B",
+        "status": "match",
+        "expected_value": "10.0%",
+        "message": "정상 점포 10곳 중 ShopPulse가 탐지한 곳은 S02 한 곳입니다. 오탐률은 1 ÷ 10 × 100 = 10.0%로 보고서와 일치합니다.",
+        "filters": {
+          "true_fault_type": "normal",
+          "shoppulse_detected": "True"
+        },
+        "denominator_filters": {
+          "true_fault_type": "normal"
+        },
+        "evidence_lines": [
+          3
+        ]
+      },
+      {
+        "id": "C",
+        "status": "mismatch",
+        "expected_value": "10.0%",
+        "message": "정상 점포 10곳 중 ShopPulse의 오탐은 S02 한 곳으로 10.0%입니다. 보고서의 8.0%보다 2.0%p 높습니다.",
+        "filters": {
+          "true_fault_type": "normal",
+          "shoppulse_detected": "True"
+        },
+        "denominator_filters": {
+          "true_fault_type": "normal"
+        },
+        "evidence_lines": [
+          3
+        ]
+      },
+      {
+        "id": "D",
+        "status": "match",
+        "expected_value": "50%",
+        "message": "별도 범위가 제시되지 않아 CSV 전체 4행을 분모로 계산했습니다. 완료 2행을 4행으로 나누면 50%로 보고서와 일치합니다.",
+        "filters": {
+          "상태": "완료"
+        },
+        "denominator_filters": {},
+        "evidence_lines": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": "E",
+        "status": "match",
+        "expected_value": "50%",
+        "message": "제조팀 2행 중 상태가 완료인 행은 1행입니다. 완료율은 1 ÷ 2 × 100 = 50%로 보고서와 일치합니다.",
+        "filters": {
+          "팀": "제조",
+          "상태": "완료"
+        },
+        "denominator_filters": {
+          "팀": "제조"
+        },
+        "evidence_lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "F",
+        "status": "match",
+        "expected_value": "50000",
+        "message": "금액_원 열의 합계는 20,000원 + 30,000원 = 50,000원입니다. 보고서의 5만 원과 일치합니다.",
+        "evidence_lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "G",
+        "status": "clarify",
+        "expected_value": null,
+        "message": "요청하신 '오뮤'를 그대로 세면 0건이고, 보고서 문구에 해당하는 '오류'는 CSV 3번째 줄에 1건 있습니다. 보고서 검산에는 '오류'를 기준으로 세면 될까요?",
+        "filters": {
+          "상태": "오뮤"
+        },
+        "evidence_lines": [
+          3
+        ]
+      },
+      {
+        "id": "H",
+        "status": "match",
+        "expected_value": "2.5",
+        "message": "조건이 '적용'인 두 행의 시간은 2.0초와 3.0초입니다. 산술평균은 (2.0 + 3.0) ÷ 2 = 2.5초로 보고서와 일치합니다.",
+        "filters": {
+          "조건": "적용"
+        },
+        "evidence_lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "I",
+        "status": "clarify",
+        "expected_value": null,
+        "message": "전체 30행에서 ShopPulse의 고장 여부를 이진 분류로 계산하면 실제 고장 20건을 모두 탐지했고 정상 점포 1건을 오탐했습니다. 이때 F1은 40 ÷ 41 ≈ 97.6%입니다. 정상과 세 가지 고장 유형의 다중 분류에서 micro F1을 계산하면 29 ÷ 30 ≈ 96.7%입니다. 보고서가 어떤 모델과 F1 정의를 사용했는지 확인해 주세요."
+      }
+    ]
+  }
+}

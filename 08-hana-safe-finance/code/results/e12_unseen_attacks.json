@@ -1,0 +1,318 @@
+{
+  "n": {
+    "A28": 262,
+    "A29": 249,
+    "A17": 244,
+    "A19": 219,
+    "A21": 230,
+    "A22": 213,
+    "A24": 222,
+    "A25": 259,
+    "A26": 234,
+    "bonafide": 1274,
+    "ref_genuine_2019": 4000
+  },
+  "note": "ASVspoof 5 eval flac_E_aa.tar 안의 코덱 미적용 발화. 기준값은 E9 진짜 손님(2019, 휴대폰→G.711) 하위 5%·1%",
+  "detectors": {
+    "xlsr_phone": {
+      "mobile": {
+        "bonafide5_low_at_e9_thr": 0.14913657770800628,
+        "bonafide5_high_at_e9_thr": 0.6624803767660911,
+        "A28": {
+          "pass_e9_thr": 0.007633587786259542,
+          "pass_bona5_thr": 0.8969465648854962,
+          "high_e9_thr": 0.9465648854961832
+        },
+        "A29": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.5823293172690763,
+          "high_e9_thr": 0.9919678714859438
+        },
+        "A17": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.6352459016393442,
+          "high_e9_thr": 0.9959016393442623
+        },
+        "A19": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0,
+          "high_e9_thr": 1.0
+        },
+        "A21": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.05217391304347826,
+          "high_e9_thr": 1.0
+        },
+        "A22": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.09389671361502347,
+          "high_e9_thr": 1.0
+        },
+        "A24": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.22972972972972974,
+          "high_e9_thr": 1.0
+        },
+        "A25": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.019305019305019305,
+          "high_e9_thr": 1.0
+        },
+        "A26": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.1111111111111111,
+          "high_e9_thr": 1.0
+        }
+      },
+      "relay": {
+        "bonafide5_low_at_e9_thr": 0.03218210361067504,
+        "bonafide5_high_at_e9_thr": 0.8610675039246468,
+        "A28": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.8816793893129771,
+          "high_e9_thr": 0.9694656488549618
+        },
+        "A29": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.6265060240963856,
+          "high_e9_thr": 0.9959839357429718
+        },
+        "A17": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.680327868852459,
+          "high_e9_thr": 0.9959016393442623
+        },
+        "A19": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0045662100456621,
+          "high_e9_thr": 1.0
+        },
+        "A21": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.1,
+          "high_e9_thr": 1.0
+        },
+        "A22": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.20187793427230047,
+          "high_e9_thr": 1.0
+        },
+        "A24": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.44594594594594594,
+          "high_e9_thr": 1.0
+        },
+        "A25": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.06563706563706563,
+          "high_e9_thr": 1.0
+        },
+        "A26": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.1623931623931624,
+          "high_e9_thr": 1.0
+        }
+      }
+    },
+    "xlsr_phone_vc": {
+      "mobile": {
+        "bonafide5_low_at_e9_thr": 0.23390894819466249,
+        "bonafide5_high_at_e9_thr": 0.5706436420722135,
+        "A28": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.8473282442748091,
+          "high_e9_thr": 0.9541984732824428
+        },
+        "A29": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.321285140562249,
+          "high_e9_thr": 1.0
+        },
+        "A17": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.26639344262295084,
+          "high_e9_thr": 1.0
+        },
+        "A19": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0,
+          "high_e9_thr": 1.0
+        },
+        "A21": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.017391304347826087,
+          "high_e9_thr": 1.0
+        },
+        "A22": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.07981220657276995,
+          "high_e9_thr": 1.0
+        },
+        "A24": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.18468468468468469,
+          "high_e9_thr": 1.0
+        },
+        "A25": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0,
+          "high_e9_thr": 1.0
+        },
+        "A26": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.038461538461538464,
+          "high_e9_thr": 1.0
+        }
+      },
+      "relay": {
+        "bonafide5_low_at_e9_thr": 0.07221350078492936,
+        "bonafide5_high_at_e9_thr": 0.8006279434850864,
+        "A28": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.851145038167939,
+          "high_e9_thr": 0.9847328244274809
+        },
+        "A29": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.3895582329317269,
+          "high_e9_thr": 1.0
+        },
+        "A17": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.3401639344262295,
+          "high_e9_thr": 1.0
+        },
+        "A19": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0091324200913242,
+          "high_e9_thr": 1.0
+        },
+        "A21": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.030434782608695653,
+          "high_e9_thr": 1.0
+        },
+        "A22": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.12206572769953052,
+          "high_e9_thr": 1.0
+        },
+        "A24": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.35585585585585583,
+          "high_e9_thr": 1.0
+        },
+        "A25": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.011583011583011582,
+          "high_e9_thr": 1.0
+        },
+        "A26": {
+          "pass_e9_thr": 0.0,
+          "pass_bona5_thr": 0.0641025641025641,
+          "high_e9_thr": 1.0
+        }
+      }
+    },
+    "aasist_pretrained": {
+      "mobile": {
+        "bonafide5_low_at_e9_thr": 0.7974882260596546,
+        "bonafide5_high_at_e9_thr": 0.019623233908948195,
+        "A28": {
+          "pass_e9_thr": 0.7824427480916031,
+          "pass_bona5_thr": 0.9618320610687023,
+          "high_e9_thr": 0.015267175572519083
+        },
+        "A29": {
+          "pass_e9_thr": 0.8554216867469879,
+          "pass_bona5_thr": 0.9879518072289156,
+          "high_e9_thr": 0.0
+        },
+        "A17": {
+          "pass_e9_thr": 0.819672131147541,
+          "pass_bona5_thr": 0.9631147540983607,
+          "high_e9_thr": 0.01639344262295082
+        },
+        "A19": {
+          "pass_e9_thr": 0.7853881278538812,
+          "pass_bona5_thr": 0.9497716894977168,
+          "high_e9_thr": 0.0182648401826484
+        },
+        "A21": {
+          "pass_e9_thr": 0.8,
+          "pass_bona5_thr": 0.9695652173913043,
+          "high_e9_thr": 0.013043478260869565
+        },
+        "A22": {
+          "pass_e9_thr": 0.6291079812206573,
+          "pass_bona5_thr": 0.8826291079812206,
+          "high_e9_thr": 0.07042253521126761
+        },
+        "A24": {
+          "pass_e9_thr": 0.6621621621621622,
+          "pass_bona5_thr": 0.9054054054054054,
+          "high_e9_thr": 0.05405405405405406
+        },
+        "A25": {
+          "pass_e9_thr": 0.7992277992277992,
+          "pass_bona5_thr": 0.9652509652509652,
+          "high_e9_thr": 0.011583011583011582
+        },
+        "A26": {
+          "pass_e9_thr": 0.8717948717948718,
+          "pass_bona5_thr": 0.9829059829059829,
+          "high_e9_thr": 0.01282051282051282
+        }
+      },
+      "relay": {
+        "bonafide5_low_at_e9_thr": 0.7535321821036107,
+        "bonafide5_high_at_e9_thr": 0.015698587127158554,
+        "A28": {
+          "pass_e9_thr": 0.7442748091603053,
+          "pass_bona5_thr": 0.9732824427480916,
+          "high_e9_thr": 0.007633587786259542
+        },
+        "A29": {
+          "pass_e9_thr": 0.8273092369477911,
+          "pass_bona5_thr": 0.9759036144578314,
+          "high_e9_thr": 0.004016064257028112
+        },
+        "A17": {
+          "pass_e9_thr": 0.7131147540983607,
+          "pass_bona5_thr": 0.9713114754098361,
+          "high_e9_thr": 0.004098360655737705
+        },
+        "A19": {
+          "pass_e9_thr": 0.8584474885844748,
+          "pass_bona5_thr": 0.9863013698630136,
+          "high_e9_thr": 0.0
+        },
+        "A21": {
+          "pass_e9_thr": 0.8260869565217391,
+          "pass_bona5_thr": 0.9782608695652174,
+          "high_e9_thr": 0.004347826086956522
+        },
+        "A22": {
+          "pass_e9_thr": 0.6431924882629108,
+          "pass_bona5_thr": 0.863849765258216,
+          "high_e9_thr": 0.056338028169014086
+        },
+        "A24": {
+          "pass_e9_thr": 0.6396396396396397,
+          "pass_bona5_thr": 0.9279279279279279,
+          "high_e9_thr": 0.02702702702702703
+        },
+        "A25": {
+          "pass_e9_thr": 0.7876447876447876,
+          "pass_bona5_thr": 0.972972972972973,
+          "high_e9_thr": 0.015444015444015444
+        },
+        "A26": {
+          "pass_e9_thr": 0.8247863247863247,
+          "pass_bona5_thr": 0.9743589743589743,
+          "high_e9_thr": 0.01282051282051282
+        }
+      }
+    }
+  }
+}

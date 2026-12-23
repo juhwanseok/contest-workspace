@@ -1,0 +1,91 @@
+[
+  {
+    "id": "A",
+    "action": "audit",
+    "message": "데이터 행 하나를 점포 한 곳으로 보고, 전체 데이터 행 개수를 본문의 30개와 비교하겠습니다.",
+    "claim": {
+      "quote": "이번 검증은 총 30개 점포에서 진행했다.",
+      "value": "30",
+      "metric": "count",
+      "unit": "number",
+      "decimals": 0,
+      "filters": {}
+    }
+  },
+  {
+    "id": "B",
+    "action": "audit",
+    "message": "`true_fault_type`이 `normal`인 행을 분모로 하고, 그중 `shoppulse_detected`가 `True`인 행을 분자로 세어 오탐률을 소수 첫째 자리까지 비교하겠습니다.",
+    "claim": {
+      "quote": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+      "value": "10.0",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 1,
+      "filters": {"shoppulse_detected": "True"},
+      "denominator_filters": {"true_fault_type": "normal"}
+    }
+  },
+  {
+    "id": "C",
+    "action": "audit",
+    "message": "`true_fault_type`이 `normal`인 행 중 `shoppulse_detected`가 `True`인 행의 비율을 백분율로 계산해, 본문 표기에 맞춰 소수 첫째 자리까지 비교하겠습니다.",
+    "claim": {
+      "quote": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+      "value": "8.0",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 1,
+      "filters": {"shoppulse_detected": "True"},
+      "denominator_filters": {"true_fault_type": "normal"}
+    }
+  },
+  {
+    "id": "D",
+    "action": "clarify",
+    "message": "분자는 `상태`가 `완료`인 행입니다. 분모는 전체 데이터 행으로 할까요, 아니면 `팀` 열의 특정 값에 해당하는 행으로 할까요?"
+  },
+  {
+    "id": "E",
+    "action": "audit",
+    "message": "`팀`이 `제조`인 행을 분모로 하고, 그중 `상태`가 `완료`인 행을 분자로 세어 본문의 50%와 비교하겠습니다.",
+    "claim": {
+      "quote": "제조팀의 완료율은 50%였다.",
+      "value": "50",
+      "metric": "ratio",
+      "unit": "percent",
+      "decimals": 0,
+      "filters": {"상태": "완료"},
+      "denominator_filters": {"팀": "제조"}
+    }
+  },
+  {
+    "id": "F",
+    "action": "clarify",
+    "message": "비교하려는 값은 `금액_원` 열 전체의 합계입니다. CSV는 원 단위이고 본문은 ‘5만 원’으로 표기했습니다. 본문의 비교값을 원 단위로 확인해 주세요."
+  },
+  {
+    "id": "G",
+    "action": "clarify",
+    "message": "CSV의 `상태` 열에는 `오뮤`가 없고 `오류`가 있습니다. 어떤 값을 행 개수의 조건으로 적용할까요?"
+  },
+  {
+    "id": "H",
+    "action": "audit",
+    "message": "`조건`이 `적용`인 행의 `시간_초`를 산술평균해 본문의 2.5초와 비교하겠습니다.",
+    "claim": {
+      "quote": "조건 적용 후 평균은 2.5초였다.",
+      "value": "2.5",
+      "metric": "mean",
+      "unit": "number",
+      "decimals": 1,
+      "column": "시간_초",
+      "filters": {"조건": "적용"}
+    }
+  },
+  {
+    "id": "I",
+    "action": "unsupported",
+    "message": "F1 점수 재계산은 검산 도구의 지원 범위를 벗어납니다. 본문의 97.6%는 확인 필요입니다."
+  }
+]

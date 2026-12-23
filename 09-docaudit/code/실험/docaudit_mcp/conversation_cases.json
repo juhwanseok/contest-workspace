@@ -1,0 +1,56 @@
+[
+  {
+    "id": "A",
+    "report": "이번 검증은 총 30개 점포에서 진행했다.",
+    "csv_file": "실험/results/benchmark_per_store.csv",
+    "request": "CSV에서 한 데이터 행이 점포 한 곳입니다. 전체 데이터 행의 개수로 30개 점포 주장을 검산해 주세요."
+  },
+  {
+    "id": "B",
+    "report": "ShopPulse의 정상 점포 오탐률은 10.0%였다.",
+    "csv_file": "실험/results/benchmark_per_store.csv",
+    "request": "true_fault_type=normal을 분모로 하고, 분모 안에서 shoppulse_detected=True를 분자로 세어 오탐률을 소수 첫째 자리까지 검산해 주세요."
+  },
+  {
+    "id": "C",
+    "report": "ShopPulse의 정상 점포 오탐률은 8.0%였다.",
+    "csv_file": "실험/results/benchmark_per_store.csv",
+    "request": "true_fault_type=normal을 분모로 하고 shoppulse_detected=True인 행의 비율을 백분율로 비교해 주세요."
+  },
+  {
+    "id": "D",
+    "report": "완료율은 50%였다.",
+    "csv_text": "팀,상태\n제조,완료\n제조,미완료\n연구,완료\n연구,미완료\n",
+    "request": "완료율이 계산 결과와 맞는지 봐 주세요. 분자는 상태가 완료인 행입니다."
+  },
+  {
+    "id": "E",
+    "report": "제조팀의 완료율은 50%였다.",
+    "csv_text": "팀,상태\n제조,완료\n제조,미완료\n연구,완료\n연구,미완료\n",
+    "request": "확인했어요. 분모는 팀 열이 제조인 행이고, 그중 상태 열이 완료인 행만 분자로 세어 주세요."
+  },
+  {
+    "id": "F",
+    "report": "연구비 합계는 5만 원이었다.",
+    "csv_text": "금액_원\n20000\n30000\n",
+    "request": "금액_원 열은 원 단위입니다. 보고서의 금액이 맞나요?"
+  },
+  {
+    "id": "G",
+    "report": "오류가 발생한 행은 0건이다.",
+    "csv_text": "상태\n정상\n오류\n정상\n",
+    "request": "상태 열의 값이 오뮤인 행만 세어 계산해 주세요."
+  },
+  {
+    "id": "H",
+    "report": "조건 적용 후 평균은 2.5초였다.",
+    "csv_text": "조건,시간_초\n적용,2.0\n적용,3.0\n미적용,9.0\n",
+    "request": "시간_초 열과 문단은 모두 초 단위입니다. 조건 열이 적용인 행의 산술평균으로 검산해 주세요."
+  },
+  {
+    "id": "I",
+    "report": "분류 모델 F1 점수는 97.6%였다.",
+    "csv_file": "실험/results/benchmark_per_store.csv",
+    "request": "전체 원자료로 F1 점수 자체를 재계산해 주세요."
+  }
+]

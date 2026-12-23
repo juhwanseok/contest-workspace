@@ -1,0 +1,27 @@
+{
+  "assignment": "A",
+  "method": "manual",
+  "elapsedSeconds": 120.9,
+  "answers": [
+    {
+      "claim": 1,
+      "status": "match",
+      "value": "5",
+      "evidence": "시간_초"
+    },
+    {
+      "claim": 2,
+      "status": "mismatch",
+      "value": "50%",
+      "evidence": "상태"
+    },
+    {
+      "claim": 3,
+      "status": "mismatch",
+      "value": "50%",
+      "evidence": "상태"
+    }
+  ],
+  "questions": [],
+  "scope": "Human pilot, transcribed without changing the observed browser result"
+}

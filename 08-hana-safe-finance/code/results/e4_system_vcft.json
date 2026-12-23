@@ -1,0 +1,92 @@
+{
+  "tag": "vcft",
+  "bona_flag_target": 0.05,
+  "conds": {
+    "clean": {
+      "thr_asv": 0.43365269899368286,
+      "thr_cm": 0.22510448098182678,
+      "policies": {
+        "P1_voice_only": {
+          "spoof_straight_through": 0.65575,
+          "nontarget_straight_through": 0.009,
+          "target_app_check": 0.009
+        },
+        "P2_voice_plus_cm": {
+          "spoof_straight_through": 0.00275,
+          "nontarget_straight_through": 0.0085,
+          "target_app_check": 0.05825
+        },
+        "P0_current": {
+          "spoof_straight_through": 1.0,
+          "nontarget_straight_through": 1.0,
+          "target_app_check": 0.0
+        }
+      },
+      "knnvc": {
+        "kNNVC-05s": {
+          "P1_voice_only": 0.6866666666666666,
+          "P2_voice_plus_cm": 0.15
+        },
+        "kNNVC-10s": {
+          "P1_voice_only": 0.7933333333333333,
+          "P2_voice_plus_cm": 0.32666666666666666
+        },
+        "kNNVC-30s": {
+          "P1_voice_only": 0.9,
+          "P2_voice_plus_cm": 0.53
+        },
+        "kNNVC-60s": {
+          "P1_voice_only": 0.9133333333333333,
+          "P2_voice_plus_cm": 0.6566666666666666
+        },
+        "all": {
+          "P1_voice_only": 0.8233333333333334,
+          "P2_voice_plus_cm": 0.41583333333333333
+        }
+      }
+    },
+    "amrnb_12k": {
+      "thr_asv": 0.4885099232196808,
+      "thr_cm": -0.495168536901474,
+      "policies": {
+        "P1_voice_only": {
+          "spoof_straight_through": 0.62975,
+          "nontarget_straight_through": 0.04825,
+          "target_app_check": 0.04825
+        },
+        "P2_voice_plus_cm": {
+          "spoof_straight_through": 0.00675,
+          "nontarget_straight_through": 0.0475,
+          "target_app_check": 0.092
+        },
+        "P0_current": {
+          "spoof_straight_through": 1.0,
+          "nontarget_straight_through": 1.0,
+          "target_app_check": 0.0
+        }
+      },
+      "knnvc": {
+        "kNNVC-05s": {
+          "P1_voice_only": 0.6133333333333333,
+          "P2_voice_plus_cm": 0.14666666666666667
+        },
+        "kNNVC-10s": {
+          "P1_voice_only": 0.7466666666666667,
+          "P2_voice_plus_cm": 0.3566666666666667
+        },
+        "kNNVC-30s": {
+          "P1_voice_only": 0.8233333333333334,
+          "P2_voice_plus_cm": 0.5833333333333334
+        },
+        "kNNVC-60s": {
+          "P1_voice_only": 0.86,
+          "P2_voice_plus_cm": 0.6866666666666666
+        },
+        "all": {
+          "P1_voice_only": 0.7608333333333334,
+          "P2_voice_plus_cm": 0.44333333333333336
+        }
+      }
+    }
+  }
+}

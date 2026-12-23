@@ -1,0 +1,12 @@
+{
+  "note": "epoch 3에서 dev EER이 다시 오르기 시작해(과적합) 학습을 중단했다. best.pth는 epoch 1 가중치. 아래 값은 학습 로그에서 옮긴 것.",
+  "args": {"model": "AASIST", "train_cache": "cm_train_aug", "dev_cache": "cm_dev_aug", "conds": "clean,g711,gsm,amrnb_12k", "bs": 24, "lr": 2e-05, "seed": 2026, "epochs_run": 3},
+  "history": [
+    {"epoch": 0, "dev": {"clean": 0.0047, "g711": 0.0089, "gsm": 0.0589, "amrnb_12k": 0.0368}},
+    {"epoch": 1, "loss": 0.1308, "dev": {"clean": 0.0032, "g711": 0.0079, "gsm": 0.0089, "amrnb_12k": 0.0111}, "mean": 0.0078},
+    {"epoch": 2, "loss": 0.0717, "dev": {"clean": 0.0032, "g711": 0.0079, "gsm": 0.0100, "amrnb_12k": 0.0111}, "mean": 0.0080},
+    {"epoch": 3, "loss": 0.0591, "dev": {"clean": 0.0058, "g711": 0.0132, "gsm": 0.0179, "amrnb_12k": 0.0147}, "mean": 0.0129}
+  ],
+  "best_epoch": 1,
+  "best_dev_mean_eer": 0.0078
+}

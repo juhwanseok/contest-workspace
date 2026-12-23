@@ -1,0 +1,89 @@
+{
+  "detector": "xlsr_phone_vc",
+  "n": {
+    "genuine": 4000,
+    "knnvc": 1200
+  },
+  "thresholds_from": "ref 진짜 손님 하위 5%·1%",
+  "conds": {
+    "ref": {
+      "genuine": {
+        "low": 0.95,
+        "mid": 0.04,
+        "high": 0.01
+      }
+    },
+    "landline": {
+      "genuine": {
+        "low": 1.0,
+        "mid": 0.0,
+        "high": 0.0
+      },
+      "knnvc_general_pass": 0.14833333333333334,
+      "knnvc_general_pass_if_reset": 0.0033333333333333335
+    },
+    "volte": {
+      "genuine": {
+        "low": 0.9985,
+        "mid": 0.0015,
+        "high": 0.0
+      },
+      "knnvc_general_pass": 0.06583333333333333,
+      "knnvc_general_pass_if_reset": 0.005
+    },
+    "weak": {
+      "genuine": {
+        "low": 0.6445,
+        "mid": 0.2395,
+        "high": 0.116
+      },
+      "knnvc_general_pass": 0.005833333333333334,
+      "knnvc_general_pass_if_reset": 0.06666666666666667
+    },
+    "weak_loss": {
+      "genuine": {
+        "low": 0.44325,
+        "mid": 0.3115,
+        "high": 0.24525
+      },
+      "knnvc_general_pass": 0.005,
+      "knnvc_general_pass_if_reset": 0.13333333333333333
+    },
+    "noisy20": {
+      "genuine": {
+        "low": 0.99875,
+        "mid": 0.00125,
+        "high": 0.0
+      },
+      "knnvc_general_pass": 0.3725,
+      "knnvc_general_pass_if_reset": 0.085
+    },
+    "noisy": {
+      "genuine": {
+        "low": 0.9715,
+        "mid": 0.0255,
+        "high": 0.003
+      },
+      "knnvc_general_pass": 0.5341666666666667,
+      "knnvc_general_pass_if_reset": 0.46166666666666667
+    },
+    "noisy5": {
+      "genuine": {
+        "low": 0.931,
+        "mid": 0.05925,
+        "high": 0.00975
+      },
+      "knnvc_general_pass": 0.6066666666666667,
+      "knnvc_general_pass_if_reset": 0.6441666666666667
+    },
+    "voip_app": {
+      "genuine": {
+        "low": 0.99875,
+        "mid": 0.00125,
+        "high": 0.0
+      },
+      "knnvc_general_pass": 0.05583333333333333,
+      "knnvc_general_pass_if_reset": 0.004166666666666667
+    }
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "n": {
+    "genuine": 4000,
+    "a2019": 4000,
+    "knnvc": 1200
+  },
+  "note": "진짜 손님 = E1 target 시행 발화, 사칭 = E1 spoof 시행 발화 + kNN-VC. 모든 통화 끝에 콜센터 G.711 회선",
+  "path_detect": {
+    "a2019": {
+      "eer_genuine_vs_relay": 0.37849999999999995
+    },
+    "knnvc": {
+      "eer_genuine_vs_relay": 0.28079166666666666
+    }
+  },
+  "grid": [
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.98,
+        "mid": 0.015,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.01,
+      "a2019_mobile_general_success": 0.02425,
+      "knnvc_relay_general_success": 0.32416666666666666,
+      "knnvc_mobile_general_success": 0.5508333333333333
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.96075,
+        "mid": 0.03425,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.0065,
+      "a2019_mobile_general_success": 0.02,
+      "knnvc_relay_general_success": 0.27166666666666667,
+      "knnvc_mobile_general_success": 0.5383333333333333
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.932,
+        "mid": 0.063,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.0055,
+      "a2019_mobile_general_success": 0.01825,
+      "knnvc_relay_general_success": 0.2375,
+      "knnvc_mobile_general_success": 0.5258333333333334
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.88325,
+        "mid": 0.11175,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.0045,
+      "a2019_mobile_general_success": 0.016,
+      "knnvc_relay_general_success": 0.18916666666666668,
+      "knnvc_mobile_general_success": 0.5058333333333334
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.95,
+        "mid": 0.04,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.00225,
+      "a2019_mobile_general_success": 0.00875,
+      "knnvc_relay_general_success": 0.18083333333333335,
+      "knnvc_mobile_general_success": 0.38
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.9315,
+        "mid": 0.0585,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.002,
+      "a2019_mobile_general_success": 0.00675,
+      "knnvc_relay_general_success": 0.15583333333333332,
+      "knnvc_mobile_general_success": 0.37083333333333335
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.90425,
+        "mid": 0.08575,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.001,
+      "a2019_mobile_general_success": 0.0065,
+      "knnvc_relay_general_success": 0.13583333333333333,
+      "knnvc_mobile_general_success": 0.36333333333333334
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.85875,
+        "mid": 0.13125,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.0005,
+      "a2019_mobile_general_success": 0.00575,
+      "knnvc_relay_general_success": 0.115,
+      "knnvc_mobile_general_success": 0.3491666666666667
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.9,
+        "mid": 0.08,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.0005,
+      "a2019_mobile_general_success": 0.0035,
+      "knnvc_relay_general_success": 0.10416666666666667,
+      "knnvc_mobile_general_success": 0.255
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.883,
+        "mid": 0.097,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.0005,
+      "a2019_mobile_general_success": 0.00325,
+      "knnvc_relay_general_success": 0.08583333333333333,
+      "knnvc_mobile_general_success": 0.2475
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.8585,
+        "mid": 0.1215,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.0005,
+      "a2019_mobile_general_success": 0.00325,
+      "knnvc_relay_general_success": 0.07333333333333333,
+      "knnvc_mobile_general_success": 0.24166666666666667
+    },
+    {
+      "detector": "xlsr_phone",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.8165,
+        "mid": 0.1635,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.00025,
+      "a2019_mobile_general_success": 0.00275,
+      "knnvc_relay_general_success": 0.06166666666666667,
+      "knnvc_mobile_general_success": 0.23416666666666666
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.98,
+        "mid": 0.015,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.014,
+      "a2019_mobile_general_success": 0.03925,
+      "knnvc_relay_general_success": 0.04083333333333333,
+      "knnvc_mobile_general_success": 0.09583333333333334
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.9605,
+        "mid": 0.0345,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.0105,
+      "a2019_mobile_general_success": 0.03525,
+      "knnvc_relay_general_success": 0.030833333333333334,
+      "knnvc_mobile_general_success": 0.0925
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.93175,
+        "mid": 0.06325,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.00975,
+      "a2019_mobile_general_success": 0.03425,
+      "knnvc_relay_general_success": 0.0275,
+      "knnvc_mobile_general_success": 0.09
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.88325,
+        "mid": 0.11175,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.00775,
+      "a2019_mobile_general_success": 0.03075,
+      "knnvc_relay_general_success": 0.023333333333333334,
+      "knnvc_mobile_general_success": 0.08583333333333333
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.95,
+        "mid": 0.04,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.00525,
+      "a2019_mobile_general_success": 0.019,
+      "knnvc_relay_general_success": 0.018333333333333333,
+      "knnvc_mobile_general_success": 0.03833333333333333
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.93075,
+        "mid": 0.05925,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.004,
+      "a2019_mobile_general_success": 0.018,
+      "knnvc_relay_general_success": 0.0125,
+      "knnvc_mobile_general_success": 0.0375
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.90275,
+        "mid": 0.08725,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.00375,
+      "a2019_mobile_general_success": 0.01775,
+      "knnvc_relay_general_success": 0.011666666666666667,
+      "knnvc_mobile_general_success": 0.03666666666666667
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.85625,
+        "mid": 0.13375,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.003,
+      "a2019_mobile_general_success": 0.0165,
+      "knnvc_relay_general_success": 0.010833333333333334,
+      "knnvc_mobile_general_success": 0.03666666666666667
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.9,
+        "mid": 0.08,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.0015,
+      "a2019_mobile_general_success": 0.00925,
+      "knnvc_relay_general_success": 0.006666666666666667,
+      "knnvc_mobile_general_success": 0.016666666666666666
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.88275,
+        "mid": 0.09725,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.00125,
+      "a2019_mobile_general_success": 0.009,
+      "knnvc_relay_general_success": 0.0025,
+      "knnvc_mobile_general_success": 0.015833333333333335
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.8565,
+        "mid": 0.1235,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.00125,
+      "a2019_mobile_general_success": 0.00875,
+      "knnvc_relay_general_success": 0.0025,
+      "knnvc_mobile_general_success": 0.015833333333333335
+    },
+    {
+      "detector": "xlsr_phone_vc",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.814,
+        "mid": 0.166,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.00075,
+      "a2019_mobile_general_success": 0.0085,
+      "knnvc_relay_general_success": 0.0025,
+      "knnvc_mobile_general_success": 0.015833333333333335
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.98,
+        "mid": 0.015,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.5405,
+      "a2019_mobile_general_success": 0.50925,
+      "knnvc_relay_general_success": 0.6916666666666667,
+      "knnvc_mobile_general_success": 0.8641666666666666
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.96075,
+        "mid": 0.03425,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.4405,
+      "a2019_mobile_general_success": 0.4695,
+      "knnvc_relay_general_success": 0.5858333333333333,
+      "knnvc_mobile_general_success": 0.8433333333333334
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.93125,
+        "mid": 0.06375,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.39525,
+      "a2019_mobile_general_success": 0.44925,
+      "knnvc_relay_general_success": 0.5125,
+      "knnvc_mobile_general_success": 0.8233333333333334
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.02,
+      "q1": 0.005,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.883,
+        "mid": 0.112,
+        "high": 0.005
+      },
+      "a2019_relay_general_success": 0.334,
+      "a2019_mobile_general_success": 0.413,
+      "knnvc_relay_general_success": 0.4041666666666667,
+      "knnvc_mobile_general_success": 0.7891666666666667
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.95,
+        "mid": 0.04,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.3415,
+      "a2019_mobile_general_success": 0.3295,
+      "knnvc_relay_general_success": 0.5366666666666666,
+      "knnvc_mobile_general_success": 0.7683333333333333
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.93125,
+        "mid": 0.05875,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.2735,
+      "a2019_mobile_general_success": 0.30125,
+      "knnvc_relay_general_success": 0.4525,
+      "knnvc_mobile_general_success": 0.7491666666666666
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.902,
+        "mid": 0.088,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.242,
+      "a2019_mobile_general_success": 0.286,
+      "knnvc_relay_general_success": 0.39416666666666667,
+      "knnvc_mobile_general_success": 0.7308333333333333
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.05,
+      "q1": 0.01,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.85625,
+        "mid": 0.13375,
+        "high": 0.01
+      },
+      "a2019_relay_general_success": 0.2,
+      "a2019_mobile_general_success": 0.262,
+      "knnvc_relay_general_success": 0.31333333333333335,
+      "knnvc_mobile_general_success": 0.7016666666666667
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.0,
+      "genuine": {
+        "low": 0.9,
+        "mid": 0.08,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.12175,
+      "a2019_mobile_general_success": 0.14225,
+      "knnvc_relay_general_success": 0.38333333333333336,
+      "knnvc_mobile_general_success": 0.6308333333333334
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.02,
+      "genuine": {
+        "low": 0.8835,
+        "mid": 0.0965,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.09375,
+      "a2019_mobile_general_success": 0.12675,
+      "knnvc_relay_general_success": 0.31916666666666665,
+      "knnvc_mobile_general_success": 0.6175
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.05,
+      "genuine": {
+        "low": 0.85625,
+        "mid": 0.12375,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.082,
+      "a2019_mobile_general_success": 0.121,
+      "knnvc_relay_general_success": 0.2791666666666667,
+      "knnvc_mobile_general_success": 0.6008333333333333
+    },
+    {
+      "detector": "aasist_pretrained",
+      "q5": 0.1,
+      "q1": 0.02,
+      "qp": 0.1,
+      "genuine": {
+        "low": 0.815,
+        "mid": 0.165,
+        "high": 0.02
+      },
+      "a2019_relay_general_success": 0.0675,
+      "a2019_mobile_general_success": 0.111,
+      "knnvc_relay_general_success": 0.2275,
+      "knnvc_mobile_general_success": 0.58
+    }
+  ]
+}

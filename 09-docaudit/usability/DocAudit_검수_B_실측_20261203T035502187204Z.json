@@ -1,0 +1,33 @@
+{
+  "assignment": "B",
+  "method": "docaudit_guided_mcp",
+  "elapsedSeconds": 49.5,
+  "toolWaitSeconds": 2.49,
+  "answers": [
+    {
+      "claim": 1,
+      "status": "match",
+      "value": "7",
+      "evidence": "시간"
+    },
+    {
+      "claim": 2,
+      "status": "mismatch",
+      "value": "50",
+      "evidence": "상태"
+    },
+    {
+      "claim": 3,
+      "status": "match",
+      "value": "75",
+      "evidence": "상태"
+    }
+  ],
+  "questions": [
+    {
+      "claim": 3,
+      "beforeDecision": true
+    }
+  ],
+  "denominatorConfirmed": true
+}

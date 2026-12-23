@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1600px; height: 1000px; background: #fff; font-family: "Malgun Gothic", sans-serif; color: #222; padding: 36px 44px; }
+  h1 { font-size: 30px; color: #0F6E56; font-weight: 700; }
+  .sub { font-size: 16px; color: #666; margin-top: 6px; }
+  .wrap { display: flex; gap: 36px; margin-top: 26px; }
+  .left { width: 640px; }
+  .right { flex: 1; }
+  .sec { font-size: 18px; font-weight: 700; margin-bottom: 12px; }
+  .box { border: 1.5px solid #b9b7ad; border-radius: 10px; padding: 12px 14px; font-size: 15px; background: #fafaf7; }
+  .atk { border-color: #D85A30; background: #FAECE7; color: #712B13; }
+  .new { border-color: #0F6E56; background: #E1F5EE; color: #04342C; }
+  .b { font-weight: 700; font-size: 16px; }
+  .s { font-size: 13.5px; opacity: .85; margin-top: 3px; }
+  .arrow { text-align: center; font-size: 22px; color: #888; line-height: 26px; }
+  .engine { border: 2px dashed #0F6E56; border-radius: 14px; padding: 12px; }
+  .row { display: flex; gap: 10px; }
+  .row > div { flex: 1; }
+  .tier { text-align: center; }
+  .note { font-size: 13px; color: #555; margin-top: 8px; }
+  .phones { display: flex; gap: 18px; }
+  .phone { width: 204px; height: 400px; border: 3px solid #333; border-radius: 26px; padding: 18px 12px; position: relative; background: #fff; }
+  .phone .bar { font-size: 11px; color: #888; text-align: center; margin-bottom: 10px; }
+  .app { font-size: 12px; color: #0F6E56; font-weight: 700; margin-bottom: 8px; }
+  .card { border-radius: 12px; padding: 10px; font-size: 13px; line-height: 1.45; }
+  .ask { background: #E1F5EE; }
+  .warn { background: #FAEEDA; }
+  .ok { background: #EAF3DE; }
+  .btn { display: block; border-radius: 8px; padding: 8px 6px; font-size: 13px; text-align: center; margin-top: 8px; font-weight: 700; }
+  .yes { background: #0F6E56; color: #fff; }
+  .no { background: #fff; color: #A32D2D; border: 1.5px solid #A32D2D; }
+  .cap { font-size: 13.5px; text-align: center; margin-top: 8px; font-weight: 700; }
+  .log { font-size: 11.5px; border-bottom: 1px solid #eee; padding: 6px 0; }
+  .tag { display: inline-block; font-size: 10.5px; border-radius: 6px; padding: 1px 6px; margin-top: 2px; }
+  .g { background: #EAF3DE; color: #27500A; } .r { background: #FCEBEB; color: #791F1F; } .y { background: #FAEEDA; color: #633806; }
+  .agent { display: flex; gap: 12px; margin-top: 26px; }
+  .badge { flex: 1; border-radius: 10px; padding: 12px; font-size: 14px; }
+  .bg { background: #EAF3DE; border: 1.5px solid #3B6D11; color: #173404; }
+  .by { background: #FAEEDA; border: 1.5px solid #854F0B; color: #412402; }
+  .br { background: #FCEBEB; border: 1.5px solid #A32D2D; color: #501313; }
+  .foot { position: absolute; bottom: 28px; left: 44px; right: 44px; font-size: 13px; color: #777; }
+</style></head>
+<body>
+  <h1>하나 통화신분증 — 서비스 구조와 구상 화면</h1>
+  <div class="sub">주제 03 더 안전한 금융 · 아래 화면은 설명을 위한 구상 화면이며 실제 앱·시제품이 아니다</div>
+  <div class="wrap">
+    <div class="left">
+      <div class="sec">① 서비스 구조</div>
+      <div class="box atk"><div class="b">손님이라며 걸려 온 전화 (고객센터·전화주문·지점)</div><div class="s">복제 음성 + 유출된 개인정보 + 빼낸 비밀번호</div></div>
+      <div class="arrow">▼</div>
+      <div class="engine">
+        <div class="b" style="color:#0F6E56;margin-bottom:8px">AI 위험 판정 엔진 · 손님 목소리 등록 없음</div>
+        <div class="row">
+          <div class="box new"><div class="b">합성음 탐지</div><div class="s">XLS-R, 전화 음질로 학습</div></div>
+          <div class="box"><div class="b">통화 경로 지문</div><div class="s">상담사 화면 참고 표시</div></div>
+          <div class="box new"><div class="b">요청 종류(중요 요청)</div><div class="s">이체·대체·정보 변경·대량·누적 매도·처음 사는 종목 매수</div></div>
+        </div>
+      </div>
+      <div class="arrow">▼</div>
+      <div class="row">
+        <div class="box tier"><div class="b">낮음</div><div class="s">추가 절차 없음</div></div>
+        <div class="box tier new"><div class="b">중간</div><div class="s">하나증권V 원탭 확인</div></div>
+        <div class="box tier new"><div class="b">높음</div><div class="s">앱 승인 · 이체·변경은 지연</div></div>
+      </div>
+      <div class="note">중요 요청은 최소 '중간' · 전화 이체·대체·정보 변경은 24시간 지연 · 앱 없으면 등록 번호 되걸기</div>
+      <div style="height:22px"></div>
+      <div class="row">
+        <div class="box atk"><div class="b">직원이라며 걸려 온 전화</div><div class="s">리딩방·가짜 앱 유인</div></div>
+        <div style="flex:0 0 30px" class="arrow">▶</div>
+        <div class="box new"><div class="b">앱에 발신 직원 표시</div><div class="s">없으면 끊고 1588-3111로 확인</div></div>
+      </div>
+      <div class="arrow">▼</div>
+      <div class="box new"><div class="b">모든 통화는 손님의 '내 통화 기록'에</div><div class="s">누가·언제·무슨 요청·판정 결과 → 이상하면 바로 신고 → 탐지기 재학습</div></div>
+    </div>
+    <div class="right">
+      <div class="sec">② 손님이 보는 화면 (하나증권V, 구상)</div>
+      <div class="phones">
+        <div><div class="phone"><div class="bar">통화 중 · 00:42</div><div class="app">하나증권V</div>
+          <div class="card ask"><b>지금 고객센터와<br>통화 중이신가요?</b><br><br>요청 내용<br>· 연락처 변경<br><br><span style="font-size:11.5px;color:#555">누가 시켜서 하는 요청이면<br>'아니요'. 금융사·수사기관은<br>이런 요청을 시키지 않아요</span></div>
+          <span class="btn yes">네, 제가 걸었어요</span><span class="btn no">아니요</span></div>
+          <div class="cap">중간: 원탭 확인</div></div>
+        <div><div class="phone"><div class="bar">알림</div><div class="app">하나증권V</div>
+          <div class="card warn"><b>전화 이체 승인</b><br><br>요청 시각 10:05<br>받는 계좌 ◇◇은행 ****21<br><br>승인하면 <b>24시간 뒤</b> 실행되며<br>그 전까지 언제든 취소할 수 있어요</div>
+          <span class="btn yes">앱에서 승인</span><span class="btn no">내가 한 요청 아님</span></div>
+          <div class="cap">높음: 앱 승인 (전화 이체)</div></div>
+        <div><div class="phone"><div class="bar">전화 수신 중</div><div class="app">하나증권V</div>
+          <div class="card ok"><b>지금 전화한 사람</b><br><br>하나증권 고객센터<br>상담사 하나7(예시)<br><span class="tag g">하나증권 인증 발신</span><br><span style="font-size:11px;color:#555">나에게 온 공식 연락 기록 조회 가능</span><br><br><span style="font-size:11.5px;color:#555">이 표시 없이 하나증권이라고 하면<br>끊고 1588-3111로 확인해 주세요</span></div></div>
+          <div class="cap">직원 발신 표시</div></div>
+        <div><div class="phone"><div class="bar">내 통화 기록</div><div class="app">하나증권V</div>
+          <div class="log">11/12 09:10 · 손님 → 고객센터<br>잔고 문의 <span class="tag g">정상</span></div>
+          <div class="log">11/12 10:30 · 손님 → 고객센터<br>연락처 변경 <span class="tag g">손님 확인·24시간 뒤 반영</span></div>
+          <div class="log">11/13 13:40 · 등록 번호 → 고객센터<br>전화 매도 주문 <span class="tag r">합성음 의심·차단</span></div>
+          <div class="log">11/13 15:20 · 고객센터 → 손님<br>상담 안내 <span class="tag g">인증 발신</span></div>
+          <span class="btn no" style="margin-top:12px">이 기록 신고하기</span></div>
+          <div class="cap">내 통화 기록</div></div>
+      </div>
+      <div class="sec" style="margin-top:28px">③ 상담사 화면의 위험 표시 (구상)</div>
+      <div class="agent">
+        <div class="badge bg"><b>초록 · 추가 확인 불필요</b><br>기존 본인확인, 추가 절차 없음<br><span style="font-size:12.5px">진짜 손님 기준값 95%</span></div>
+        <div class="badge by"><b>주황 · 원탭 확인 발송</b><br>"손님, 앱 알림을 한 번만 눌러 주세요"<br><span style="font-size:12.5px">일반 요청 진짜 손님 4% · 중요 요청은 항상</span></div>
+        <div class="badge br"><b>빨강 · 합성음 의심</b> (참고: 인터넷전화 경로)<br>앱 승인 진행, 승인 전 처리 금지<br><span style="font-size:12.5px">진짜 손님 기준값 1%</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">비율은 공개 데이터(ASVspoof 2019, 휴대폰 AMR-NB 코덱 시뮬레이션) 실험 값이며 실서비스 성능이 아니다. 이름·계좌는 예시.</div>
+</body></html>
