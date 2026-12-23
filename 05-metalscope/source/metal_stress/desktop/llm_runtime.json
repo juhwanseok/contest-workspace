@@ -1,0 +1,13 @@
+{
+  "gemma4:31b": {
+    "label": "Gemma 4 · 로컬 실행",
+    "host": "http://127.0.0.1:11435",
+    "options": {"num_batch": 128},
+    "reason": "2026-10-08 실제 응답 검증: batch32는 CLIP 최소 영상 예산 오류. 기본 GPU 서버는 종료. 프로젝트 전용 서버에서 flash attention 비활성화 후 Gemma4 응답 성공. 시스템 Ollama 설정은 변경하지 않음."
+  },
+  "qwen2.5:14b-instruct-q4_K_M": {
+    "label": "CPU 호환 실행",
+    "options": {"num_gpu": 0, "num_batch": 32},
+    "reason": "2026-09-23 GPU runner terminated on both tool and plain chat requests; CPU request verified. App-only request options; no global Ollama configuration changed."
+  }
+}

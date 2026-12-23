@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* 숨은한국은 라이트 테마 고정 (혼잡 색상 대비 유지) */
+html, body {
+  background: #ffffff;
+  color: #1e293b;
+  font-family: -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

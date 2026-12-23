@@ -1,0 +1,222 @@
+{
+  "source": "OA-15182 2026.06.01~14 + OA-15492 막차(LSTTM_HRM, 2026.12 조회 시간표, sample 키 역코드 조회)",
+  "matched_stations": 46,
+  "lasttrain_station_dow": 138,
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3
+  ],
+  "lasttrain_feature_importance_seed42": {
+    "prior_sh": 418,
+    "rent_15m": 18,
+    "ret_15m": 169,
+    "ewma_rent_fast": 99,
+    "ewma_rent_slow": 188,
+    "rent_momentum": 146,
+    "mins_from_midnight": 211,
+    "delta_from_station_peak": 195,
+    "city_night_ewma": 190,
+    "is_weekend": 32,
+    "dt_last_first": 165,
+    "dt_last_final": 126,
+    "frac_last_passed": 3
+  },
+  "table": {
+    "all": {
+      "n": 39600,
+      "pos_rate": 0.1647,
+      "prior": {
+        "pr_auc": 0.3013,
+        "f1": 0.3596,
+        "prec_at_r50": 0.2678
+      },
+      "base10": {
+        "pr_auc": [
+          0.3368,
+          0.0004
+        ],
+        "roc_auc": [
+          0.7019,
+          0.0003
+        ],
+        "f1": [
+          0.3743,
+          0.003
+        ],
+        "prec_at_r50": [
+          0.2971,
+          0.0012
+        ]
+      },
+      "plus_lasttrain13": {
+        "pr_auc": [
+          0.339,
+          0.0003
+        ],
+        "roc_auc": [
+          0.7022,
+          0.0003
+        ],
+        "f1": [
+          0.3726,
+          0.002
+        ],
+        "prec_at_r50": [
+          0.2964,
+          0.0006
+        ]
+      },
+      "pr_auc_rel_pct_vs_base": 0.7,
+      "pr_auc_rel_pct_vs_prior": 12.5,
+      "f1_rel_pct_vs_base": -0.5
+    },
+    "weekend": {
+      "n": 16800,
+      "pos_rate": 0.1823,
+      "prior": {
+        "pr_auc": 0.315,
+        "f1": 0.3783,
+        "prec_at_r50": 0.289
+      },
+      "base10": {
+        "pr_auc": [
+          0.3555,
+          0.0006
+        ],
+        "roc_auc": [
+          0.6932,
+          0.0003
+        ],
+        "f1": [
+          0.3926,
+          0.0015
+        ],
+        "prec_at_r50": [
+          0.3181,
+          0.0017
+        ]
+      },
+      "plus_lasttrain13": {
+        "pr_auc": [
+          0.3583,
+          0.0005
+        ],
+        "roc_auc": [
+          0.6943,
+          0.0004
+        ],
+        "f1": [
+          0.3935,
+          0.0011
+        ],
+        "prec_at_r50": [
+          0.3197,
+          0.0013
+        ]
+      },
+      "pr_auc_rel_pct_vs_base": 0.8,
+      "pr_auc_rel_pct_vs_prior": 13.7,
+      "f1_rel_pct_vs_base": 0.2
+    },
+    "matched_46": {
+      "n": 18216,
+      "pos_rate": 0.1742,
+      "prior": {
+        "pr_auc": 0.3113,
+        "f1": 0.3536,
+        "prec_at_r50": 0.2634
+      },
+      "base10": {
+        "pr_auc": [
+          0.3452,
+          0.0007
+        ],
+        "roc_auc": [
+          0.6895,
+          0.0005
+        ],
+        "f1": [
+          0.3738,
+          0.0029
+        ],
+        "prec_at_r50": [
+          0.2952,
+          0.0008
+        ]
+      },
+      "plus_lasttrain13": {
+        "pr_auc": [
+          0.3499,
+          0.0006
+        ],
+        "roc_auc": [
+          0.6906,
+          0.0004
+        ],
+        "f1": [
+          0.3728,
+          0.0015
+        ],
+        "prec_at_r50": [
+          0.2936,
+          0.0008
+        ]
+      },
+      "pr_auc_rel_pct_vs_base": 1.4,
+      "pr_auc_rel_pct_vs_prior": 12.4,
+      "f1_rel_pct_vs_base": -0.3
+    },
+    "post_last_0_20": {
+      "n": 1251,
+      "pos_rate": 0.1535,
+      "prior": {
+        "pr_auc": 0.2048,
+        "f1": 0.3016,
+        "prec_at_r50": 0.2137
+      },
+      "base10": {
+        "pr_auc": [
+          0.2415,
+          0.0021
+        ],
+        "roc_auc": [
+          0.6442,
+          0.0015
+        ],
+        "f1": [
+          0.2822,
+          0.0121
+        ],
+        "prec_at_r50": [
+          0.2148,
+          0.0038
+        ]
+      },
+      "plus_lasttrain13": {
+        "pr_auc": [
+          0.2466,
+          0.0025
+        ],
+        "roc_auc": [
+          0.6467,
+          0.0018
+        ],
+        "f1": [
+          0.3097,
+          0.0067
+        ],
+        "prec_at_r50": [
+          0.214,
+          0.0025
+        ]
+      },
+      "pr_auc_rel_pct_vs_base": 2.1,
+      "pr_auc_rel_pct_vs_prior": 20.4,
+      "f1_rel_pct_vs_base": 9.7
+    }
+  },
+  "caveat": "막차 시간표는 2026.12 조회본을 2026.06 이력에 적용(시간표 변경 가능성), 미매칭 54개소는 결측(LightGBM 결측 분기)"
+}

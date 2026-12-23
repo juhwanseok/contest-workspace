@@ -1,0 +1,159 @@
+{
+  "source": "서울 열린데이터광장 OA-12913 (2026년 10월)",
+  "formula": "SDI_k = (R_k / R_Seoul) * (1 + N_share_k), where R_k = on_0002 / on_2223",
+  "r_seoul_pct": 17.35,
+  "hubs_sorted_by_sdi": [
+    {
+      "hub": "동대문·DDP",
+      "bandit01": true,
+      "on_0002_day": 606.3,
+      "retention_ratio_pct": 75.43,
+      "n_share_pct": 67.9,
+      "sdi": 7.3
+    },
+    {
+      "hub": "이태원",
+      "bandit01": false,
+      "on_0002_day": 347.4,
+      "retention_ratio_pct": 59.83,
+      "n_share_pct": 71.7,
+      "sdi": 5.92
+    },
+    {
+      "hub": "종로2~3가",
+      "bandit01": false,
+      "on_0002_day": 1469.5,
+      "retention_ratio_pct": 61.95,
+      "n_share_pct": 50.7,
+      "sdi": 5.38
+    },
+    {
+      "hub": "건대입구",
+      "bandit01": false,
+      "on_0002_day": 510.8,
+      "retention_ratio_pct": 55.58,
+      "n_share_pct": 66.9,
+      "sdi": 5.34
+    },
+    {
+      "hub": "선릉",
+      "bandit01": false,
+      "on_0002_day": 195.5,
+      "retention_ratio_pct": 47.72,
+      "n_share_pct": 60.2,
+      "sdi": 4.41
+    },
+    {
+      "hub": "성수",
+      "bandit01": false,
+      "on_0002_day": 207.0,
+      "retention_ratio_pct": 40.51,
+      "n_share_pct": 44.7,
+      "sdi": 3.38
+    },
+    {
+      "hub": "강남역",
+      "bandit01": true,
+      "on_0002_day": 1243.5,
+      "retention_ratio_pct": 37.44,
+      "n_share_pct": 52.2,
+      "sdi": 3.28
+    },
+    {
+      "hub": "합정",
+      "bandit01": false,
+      "on_0002_day": 423.4,
+      "retention_ratio_pct": 36.01,
+      "n_share_pct": 54.6,
+      "sdi": 3.21
+    },
+    {
+      "hub": "홍대입구",
+      "bandit01": true,
+      "on_0002_day": 1463.8,
+      "retention_ratio_pct": 31.77,
+      "n_share_pct": 57.2,
+      "sdi": 2.88
+    },
+    {
+      "hub": "신촌",
+      "bandit01": false,
+      "on_0002_day": 655.0,
+      "retention_ratio_pct": 26.89,
+      "n_share_pct": 60.4,
+      "sdi": 2.49
+    },
+    {
+      "hub": "서울역",
+      "bandit01": true,
+      "on_0002_day": 758.9,
+      "retention_ratio_pct": 32.46,
+      "n_share_pct": 33.3,
+      "sdi": 2.49
+    },
+    {
+      "hub": "사당",
+      "bandit01": false,
+      "on_0002_day": 404.2,
+      "retention_ratio_pct": 22.08,
+      "n_share_pct": 38.8,
+      "sdi": 1.77
+    },
+    {
+      "hub": "광화문",
+      "bandit01": true,
+      "on_0002_day": 234.2,
+      "retention_ratio_pct": 21.43,
+      "n_share_pct": 42.4,
+      "sdi": 1.76
+    },
+    {
+      "hub": "영등포",
+      "bandit01": false,
+      "on_0002_day": 507.5,
+      "retention_ratio_pct": 19.38,
+      "n_share_pct": 46.1,
+      "sdi": 1.63
+    },
+    {
+      "hub": "잠실",
+      "bandit01": false,
+      "on_0002_day": 797.7,
+      "retention_ratio_pct": 17.24,
+      "n_share_pct": 30.3,
+      "sdi": 1.29
+    },
+    {
+      "hub": "신림",
+      "bandit01": false,
+      "on_0002_day": 662.1,
+      "retention_ratio_pct": 16.23,
+      "n_share_pct": 34.8,
+      "sdi": 1.26
+    },
+    {
+      "hub": "명동",
+      "bandit01": true,
+      "on_0002_day": 305.1,
+      "retention_ratio_pct": 16.58,
+      "n_share_pct": 31.9,
+      "sdi": 1.26
+    },
+    {
+      "hub": "왕십리",
+      "bandit01": false,
+      "on_0002_day": 171.6,
+      "retention_ratio_pct": 14.49,
+      "n_share_pct": 37.7,
+      "sdi": 1.15
+    },
+    {
+      "hub": "구로디지털단지",
+      "bandit01": false,
+      "on_0002_day": 341.4,
+      "retention_ratio_pct": 12.12,
+      "n_share_pct": 9.9,
+      "sdi": 0.77
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": "cnn-selective-recheck-experimental-v1",
+  "label": "CNN·ViT 2차 검증 실험",
+  "training": "1차 D4 ResNet18 시드 44 · 재검사 R8 ViT 시드 44",
+  "models": [
+    {
+      "seed": 44,
+      "threshold": 0.7996203899383546,
+      "sha256": "99c54cd2b63cb8bdbd50f18b3b0a6d4de307be2d49a17a299d124a18347b8c0c",
+      "path": "literature_expansion_20261008_v1\\D4\\model_seed44.pth",
+      "architecture": "CNN"
+    }
+  ],
+  "policy_path": "desktop/releases/defect-mixup-v1/policy.json",
+  "policy_sha256": "234cfeee061a72f38d5ace4f06306416ec163556b961ca6df79615212b6c8502",
+  "policy_mode": "identity",
+  "policy_note": "1차 CNN 점수 0.500~0.999에서만 ViT를 사용하고 결합 점수로 자동 처리 또는 사람 확인을 선택합니다.",
+  "quality_thresholds": [
+    15.501635026931764,
+    0.04486280409619212
+  ],
+  "validation_report": "second_stage_fp_20261111_v1/방법론_후속검증.md",
+  "review_policy": {
+    "version": "cnn-margin-v1",
+    "normal_margin": 0
+  },
+  "fusion": {
+    "mode": "cnn_single",
+    "offset": 0.7996203899383546,
+    "review_thresholds": {
+      "5": 0.1288799673318862,
+      "10": 0.18656972646713246
+    },
+    "selective_recheck": {
+      "weight": 0.4,
+      "bottom": 0.5,
+      "top": 0.999,
+      "low": -0.6087751473947434,
+      "high": 2.668020376109434
+    }
+  },
+  "history_mode": "direct_records",
+  "demo_dir": "desktop/releases/cnn-simple-v1/demo",
+  "recheck_model": {
+    "seed": 44,
+    "threshold": 0.8824278712272645,
+    "sha256": "98e90825861747ad1b0ffb75dad63c571b2616bf4d1847b94f70b766c90ec933",
+    "path": "vit_tuning_20261008_v1\\R8\\model_seed44.pth",
+    "architecture": "ViT"
+  }
+}

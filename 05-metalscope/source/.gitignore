@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.log
+metal_stress/data/
+metal_stress/desktop_data/
+metal_stress/pipeline_runs/
+*.sqlite3*
+.env
+.env.*

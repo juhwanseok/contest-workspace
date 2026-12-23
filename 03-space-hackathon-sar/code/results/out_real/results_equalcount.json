@@ -1,0 +1,42 @@
+{
+  "event_SCCD_n": 49866,
+  "null_SCCD_n": 0,
+  "event_cells": 134548,
+  "null_cells": 133663,
+  "methods": {
+    "z (화소별 표준점수)": {
+      "threshold_from_event": 2.6065,
+      "event_n": 49866,
+      "null_n": 325,
+      "null_km2": 2.1,
+      "null_frac": 0.0024,
+      "event_pos_rate": 0.43,
+      "event_neg_rate": 0.695
+    },
+    "Δγ (감소량)": {
+      "threshold_from_event": 0.4514,
+      "event_n": 49866,
+      "null_n": 540,
+      "null_km2": 3.5,
+      "null_frac": 0.004,
+      "event_pos_rate": 0.55,
+      "event_neg_rate": 0.667
+    },
+    "SCCD t 순위(임계값만 고정)": {
+      "threshold_from_event": 2.404,
+      "event_n": 49866,
+      "null_n": 265,
+      "null_km2": 1.7,
+      "null_frac": 0.002,
+      "event_pos_rate": 0.461,
+      "event_neg_rate": 0.726
+    },
+    "SCCD q=0.05 (BH)": {
+      "event_n": 49866,
+      "null_n": 0,
+      "null_km2": 0.0,
+      "event_pos_rate": 0.461,
+      "event_neg_rate": 0.726
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# 학습용 사진·모델 가중치는 용량이 커서 저장소에 올리지 않는다
+dataset/
+runs/
+*.pt
+*.pth
+*.safetensors
+.venv/

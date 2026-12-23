@@ -1,0 +1,72 @@
+[
+ {
+  "name": "고운사",
+  "lat": 36.4581461,
+  "lon": 128.7496078,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "고운사, 일직점곡로, 후평리, 의성군, 경상북도, 37327, 대한민국"
+ },
+ {
+  "name": "단촌면",
+  "lat": 36.42219,
+  "lon": 128.6931,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "단촌면, 의성군, 경상북도, 37327, 대한민국"
+ },
+ {
+  "name": "임하면",
+  "lat": 36.51276,
+  "lon": 128.84811,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "임하면, 안동시, 경상북도, 36738, 대한민국"
+ },
+ {
+  "name": "길안면",
+  "lat": 36.42406,
+  "lon": 128.9194,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "길안면, 안동시, 경상북도, 36735, 대한민국"
+ },
+ {
+  "name": "남후면",
+  "lat": 36.52845,
+  "lon": 128.63351,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "남후면, 안동시, 경상북도, 대한민국"
+ },
+ {
+  "name": "진보면",
+  "lat": 36.52935,
+  "lon": 129.05015,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "진보면, 청송군, 경상북도, 대한민국"
+ },
+ {
+  "name": "파천면",
+  "lat": 36.45991,
+  "lon": 129.0218,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "파천면, 청송군, 경상북도, 대한민국"
+ },
+ {
+  "name": "청송읍",
+  "lat": 36.41994,
+  "lon": 129.09199,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "청송읍, 청송군, 경상북도, 대한민국"
+ },
+ {
+  "name": "지품면",
+  "lat": 36.45856,
+  "lon": 129.25209,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "지품면, 영덕군, 경상북도, 36444, 대한민국"
+ },
+ {
+  "name": "석보면",
+  "lat": 36.5578921,
+  "lon": 129.1246715,
+  "source": "OpenStreetMap Nominatim",
+  "osm": "석보면, 영양군, 경상북도, 36560, 대한민국"
+ }
+]

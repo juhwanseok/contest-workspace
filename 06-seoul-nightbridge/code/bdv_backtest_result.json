@@ -1,0 +1,143 @@
+{
+  "source": "서울 열린데이터광장 OA-15182 (2026년 6월 공공자전거 대여이력, 2주간 평일+주말 금·토·일 포함)",
+  "proxy_definition": "실시간 거치대 재고 미포함 → '향후 15분 순유출(대여-반납) >= 2대' 급감 이벤트 프록시 예측",
+  "total_rows_scanned": 2500000,
+  "train_days": [
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-06",
+    "2026-06-07"
+  ],
+  "test_days": [
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-13",
+    "2026-06-14"
+  ],
+  "n_stations": 100,
+  "n_test_samples": 39600,
+  "n_test_weekend_samples": 16800,
+  "positive_rate_test_pct": 16.47,
+  "positive_rate_weekend_pct": 18.23,
+  "features": [
+    "prior_sh",
+    "rent_15m",
+    "ret_15m",
+    "ewma_rent_fast",
+    "ewma_rent_slow",
+    "rent_momentum",
+    "mins_from_midnight",
+    "delta_from_station_peak",
+    "city_night_ewma",
+    "is_weekend"
+  ],
+  "lgbm_feature_importance": {
+    "prior_sh": 457,
+    "rent_15m": 22,
+    "ret_15m": 167,
+    "ewma_rent_fast": 149,
+    "ewma_rent_slow": 235,
+    "rent_momentum": 187,
+    "mins_from_midnight": 257,
+    "delta_from_station_peak": 230,
+    "city_night_ewma": 218,
+    "is_weekend": 38
+  },
+  "baseline_static": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6524,
+    "tn": 33076,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "pr_auc": 0.1647,
+    "roc_auc": 0.5,
+    "prec_at_r50": 0.0
+  },
+  "baseline_prev5_rule": {
+    "tp": 2087,
+    "fp": 6831,
+    "fn": 4437,
+    "tn": 26245,
+    "precision": 0.234,
+    "recall": 0.3199,
+    "f1": 0.2703,
+    "pr_auc": 0.2016,
+    "roc_auc": 0.5262,
+    "prec_at_r50": 0.1545
+  },
+  "prior_only": {
+    "tp": 3655,
+    "fp": 10148,
+    "fn": 2869,
+    "tn": 22928,
+    "precision": 0.2648,
+    "recall": 0.5602,
+    "f1": 0.3596,
+    "threshold_train": 0.2039,
+    "pr_auc": 0.3013,
+    "roc_auc": 0.6734,
+    "prec_at_r50": 0.2678
+  },
+  "bdv_lgbm": {
+    "tp": 3186,
+    "fp": 7479,
+    "fn": 3338,
+    "tn": 25597,
+    "precision": 0.2987,
+    "recall": 0.4884,
+    "f1": 0.3707,
+    "threshold_train": 0.232,
+    "pr_auc": 0.336,
+    "roc_auc": 0.7016,
+    "prec_at_r50": 0.297
+  },
+  "weekend_subset": {
+    "prior_only": {
+      "tp": 1681,
+      "fp": 4142,
+      "fn": 1382,
+      "tn": 9595,
+      "precision": 0.2887,
+      "recall": 0.5488,
+      "f1": 0.3783,
+      "threshold_train": 0.2039,
+      "pr_auc": 0.315,
+      "roc_auc": 0.6664,
+      "prec_at_r50": 0.289
+    },
+    "bdv_lgbm": {
+      "tp": 1593,
+      "fp": 3495,
+      "fn": 1470,
+      "tn": 10242,
+      "precision": 0.3131,
+      "recall": 0.5201,
+      "f1": 0.3909,
+      "threshold_train": 0.232,
+      "pr_auc": 0.3543,
+      "roc_auc": 0.6933,
+      "prec_at_r50": 0.3208
+    },
+    "pr_auc_rel_pct": 12.5,
+    "f1_rel_pct": 3.3
+  },
+  "delta_lgbm_vs_prior": {
+    "pr_auc_abs": 0.0347,
+    "pr_auc_rel_pct": 11.5,
+    "f1_abs": 0.0111,
+    "f1_rel_pct": 3.1,
+    "prec_at_r50_abs": 0.0292
+  },
+  "delta_lgbm_vs_prev5": {
+    "pr_auc_rel_pct": 66.7,
+    "f1_rel_pct": 37.1
+  }
+}

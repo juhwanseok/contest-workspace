@@ -1,0 +1,825 @@
+{
+  "updated": "2026-11-28",
+  "note": "가격은 조사 시점 기준 참고값입니다. 실제 가격은 가게·낚시터에 확인이 필요합니다.",
+  "flow_usage": {
+    "shop_detail": "shops.json의 prices(시연 가게) 또는 rental 참고 가격을 보여 준다",
+    "spot_detail": "spot_fees의 fee_text(원문)와 person_fee_from_won(1인 최저)을 보여 준다",
+    "guide_equipment": "guides.json의 장비 목록 옆에 '대여 ○원 / 사면 ○원~'을 rental·buy로 보여 준다",
+    "trip_estimate": "trip_estimates로 '오늘 예상 비용'과 '장비를 샀다면' 비교 카드를 보여 준다"
+  },
+  "rental": [
+    {
+      "item": "낚싯대 대여 (좌대 낚시터)",
+      "price_won": 5000,
+      "unit": "1개",
+      "where": "동삼어촌체험휴양마을(부산 영도) — 시연 가게",
+      "note": "구명조끼 무료",
+      "source": "공공데이터 낚시터정보(2026-05) ; 바낚 ; 바다여행(해양수산부 어촌체험)"
+    },
+    {
+      "item": "원투 낚싯대 세트 대여 (기본)",
+      "price_won": 5000,
+      "deposit_won": 10000,
+      "unit": "1세트",
+      "where": "부산 강서 명지 낚시점",
+      "note": "2020년 블로그 기준이라 지금 가격과 다를 수 있음",
+      "source": "네이버 블로그(피싱아이디 명지점 대여 안내, 2020-06)"
+    },
+    {
+      "item": "원투 낚싯대 세트 대여 (고급)",
+      "price_won": 10000,
+      "deposit_won": 25000,
+      "unit": "1세트",
+      "where": "부산 강서 명지 낚시점",
+      "note": "2020년 블로그 기준",
+      "source": "네이버 블로그(피싱아이디 명지점 대여 안내, 2020-06)"
+    },
+    {
+      "item": "낚시 용품 세트 렌탈 (초보자용)",
+      "price_won": 7000,
+      "unit": "1세트",
+      "where": "레저용품 렌탈 업체(온라인)",
+      "note": "택배 렌탈",
+      "source": "친구야 레저용품 렌탈 chinguya.co.kr"
+    }
+  ],
+  "bait": [
+    {
+      "item": "크릴 (진공 포장 1팩)",
+      "water_type": "sea",
+      "price_won": 4500,
+      "note": "방파제 찌낚시 미끼",
+      "source": "다나와 생미끼 가격비교 (대양 진공 특 백크릴)"
+    },
+    {
+      "item": "갯지렁이 (낚시점 하루 쓸 양)",
+      "water_type": "sea",
+      "price_won_min": 3000,
+      "price_won_max": 5000,
+      "note": "원투·찌낚시 미끼",
+      "source": "네이버 블로그 '바다낚시 미끼 종류, 가격 총정리'(2021-04)"
+    },
+    {
+      "item": "염장 갯지렁이 (1팩)",
+      "water_type": "sea",
+      "price_won": 4000,
+      "note": "살아 있지 않아 보관이 쉬움",
+      "source": "쿠팡 판매가(2026-11)"
+    },
+    {
+      "item": "붕어 떡밥·글루텐 (1봉)",
+      "water_type": "fresh",
+      "price_won_min": 5000,
+      "price_won_max": 12000,
+      "note": "국산 5~6천 원대, 수입 1만 원 안팎",
+      "source": "제일레져 민물 떡밥 판매가(6,300원·5,400원) ; 검색 요약"
+    }
+  ],
+  "buy": [
+    {
+      "item": "초저가 입문 세트 (낚싯대+릴+줄)",
+      "price_won_min": 13000,
+      "price_won_max": 20000,
+      "note": "10번 정도 쓰면 망가지기 쉬움",
+      "source": "쿠팡·G마켓·별담마켓 판매가(2026) ; 네이버 블로그(2024-06)"
+    },
+    {
+      "item": "입문자 풀세트",
+      "price_won_min": 31900,
+      "price_won_max": 104000,
+      "note": "낚시용품 쇼핑몰 입문 세트 가격대",
+      "source": "999피싱 입문자 풀세트(2026-11)"
+    },
+    {
+      "item": "바다 원투 입문 낚싯대+릴",
+      "price_won_min": 80000,
+      "price_won_max": 100000,
+      "note": "제대로 된 첫 장비 추천 가격대",
+      "source": "네이버 블로그(2026-04) ; 유튜브 허기자TV"
+    }
+  ],
+  "spot_fee_summary": {
+    "sea": {
+      "count": 56,
+      "median_won": 25000,
+      "min_won": 5000,
+      "max_won": 70000
+    },
+    "fresh": {
+      "count": 15,
+      "median_won": 15000,
+      "min_won": 10000,
+      "max_won": 35000
+    }
+  },
+  "trip_estimates": [
+    {
+      "id": "trip-sea-demo",
+      "title": "바다 좌대낚시 하루 (시연: 영도 동삼어촌체험휴양마을)",
+      "water_type": "sea",
+      "spot_id": "spot-202032800001000001",
+      "shop_id": "shop-demo-dongsam",
+      "items": [
+        {
+          "item": "좌대 이용료(성인)",
+          "price_won": 25000
+        },
+        {
+          "item": "낚싯대 대여",
+          "price_won": 5000
+        },
+        {
+          "item": "구명조끼",
+          "price_won": 0
+        },
+        {
+          "item": "미끼(크릴 1팩)",
+          "price_won": 4500
+        }
+      ],
+      "total_won": 34500,
+      "if_bought": {
+        "item": "입문자 풀세트를 샀다면 (장비값만)",
+        "price_won_min": 31900,
+        "price_won_max": 104000
+      },
+      "message": "장비를 사지 않아도 3만 원대로 바다낚시를 해 볼 수 있어요."
+    },
+    {
+      "id": "trip-fresh",
+      "title": "민물 붕어 낚시터 하루 (부산·경남 평균)",
+      "water_type": "fresh",
+      "items": [
+        {
+          "item": "낚시터 이용료(중간값)",
+          "price_won": 15000
+        },
+        {
+          "item": "떡밥 1봉",
+          "price_won": 6000
+        },
+        {
+          "item": "낚싯대 대여(참고)",
+          "price_won": 5000
+        }
+      ],
+      "total_won": 26000,
+      "if_bought": {
+        "item": "입문자 풀세트를 샀다면 (장비값만)",
+        "price_won_min": 31900,
+        "price_won_max": 104000
+      },
+      "message": "민물 낚시터는 이용료가 1~3만 원대라 가볍게 시작하기 좋아요."
+    }
+  ],
+  "spot_fees": [
+    {
+      "spot_id": "spot-202553300001000010",
+      "name": "한마음낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000012",
+      "name": "동영낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000002",
+      "name": "동머리낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000004",
+      "name": "동두좌대낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000008",
+      "name": "제2유동낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000006",
+      "name": "옥동산내어촌계 유료낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 15000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000015",
+      "name": "중화어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20,000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000005",
+      "name": "탄항좌대낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000013",
+      "name": "용머리낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000003",
+      "name": "장촌낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000001",
+      "name": "노대조은낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000009",
+      "name": "통영등대낚시공원",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000011",
+      "name": "유동낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000014",
+      "name": "도동 낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20,000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553300001000007",
+      "name": "중화어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "1일 20000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202353400001000004",
+      "name": "대포황토펜션 낚시터",
+      "water_type": "sea",
+      "fee_text": "(비수기 평일 7평형) 180,000원 (비수기 평일 9평형) 250,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202353400001000002",
+      "name": "황금빛노을바다 낚시터 2호",
+      "water_type": "sea",
+      "fee_text": "(성수기 주간) 180,000원 (성수기 야간) 200,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202353400001000003",
+      "name": "산분령 유료 낚시터",
+      "water_type": "sea",
+      "fee_text": "(주간) 1인 20,000원  (야간) 1인 25,000원(야간은 2인부터 가능)",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202353400001000001",
+      "name": "황금빛노을바다 낚시터",
+      "water_type": "sea",
+      "fee_text": "(성수기 주간) 180,000원 (성수기 야간) 200,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202353400001000005",
+      "name": "저도 유료낚시터",
+      "water_type": "sea",
+      "fee_text": "1인 15,000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553500001000003",
+      "name": "필봉정낚시터",
+      "water_type": "fresh",
+      "fee_text": "30,000원",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553500001000001",
+      "name": "다낚아 낚시터",
+      "water_type": "fresh",
+      "fee_text": "11,000원",
+      "person_fee_from_won": 11000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202553500001000002",
+      "name": "화현낚시터",
+      "water_type": "fresh",
+      "fee_text": "잡이터 입어료 30,000원 손맛터 입어료 15,000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453700001000007",
+      "name": "능포어촌게낚시터",
+      "water_type": "sea",
+      "fee_text": "잔교 : 5,000원 가두리 : 20,000원 (1시간 당)",
+      "person_fee_from_won": 5000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453700001000003",
+      "name": "시방어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "200,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202453700001000002",
+      "name": "덕포어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "200,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202453700001000008",
+      "name": "선창어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "15,000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453700001000006",
+      "name": "청곡어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "150,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202453700001000001",
+      "name": "유호어촌계낚시터",
+      "water_type": "sea",
+      "fee_text": "150,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202453800001000003",
+      "name": "화제낚시터",
+      "water_type": "fresh",
+      "fee_text": "15,000원/1일",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453800001000002",
+      "name": "용연낚시터",
+      "water_type": "fresh",
+      "fee_text": "10,000원/1일",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453800001000004",
+      "name": "원실내바다낚시터",
+      "water_type": "sea",
+      "fee_text": "35,000원/2시간",
+      "person_fee_from_won": 35000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202453800001000001",
+      "name": "산천낚시터",
+      "water_type": "fresh",
+      "fee_text": "15,000원/1일",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202253900001000001",
+      "name": "지정낚시터",
+      "water_type": "fresh",
+      "fee_text": "1일 30000원",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202054100001000001",
+      "name": "니모실내낚시카페",
+      "water_type": "fresh",
+      "fee_text": "10,000원",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202054100001000002",
+      "name": "두빛나래 피싱캠프",
+      "water_type": "fresh",
+      "fee_text": "25,000원",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202054200001000001",
+      "name": "갈천유료낚시터",
+      "water_type": "fresh",
+      "fee_text": "30,000원",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202454300001000004",
+      "name": "설리바다낚시터",
+      "water_type": "sea",
+      "fee_text": "1인 20,000원",
+      "person_fee_from_won": 20000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202454300001000003",
+      "name": "설리 낚시터",
+      "water_type": "sea",
+      "fee_text": "3인 120,000원",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202454300001000001",
+      "name": "사항어촌계 낚시터",
+      "water_type": "sea",
+      "fee_text": "1인 25,000원",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202254400001000002",
+      "name": "대도유료낚시터",
+      "water_type": "sea",
+      "fee_text": "좌대 15,000원 방갈로 25,000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202254400001000003",
+      "name": "송문유료낚시터",
+      "water_type": "sea",
+      "fee_text": "방갈로 30,000원",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000019",
+      "name": "실리도 어촌계 (한마음2)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000022",
+      "name": "실리도 어촌계 (백마)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000014",
+      "name": "원전어촌계 (뱃머리)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000007",
+      "name": "원전어촌계 (쌍둥이2)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000011",
+      "name": "원전어촌계 (선창)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000023",
+      "name": "실리도 어촌계 (반야2)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000005",
+      "name": "원전어촌계 (재영)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000024",
+      "name": "실리도 어촌계 (반야1)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000004",
+      "name": "원전어촌계 (조선)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000013",
+      "name": "원전어촌계 (삼성)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000017",
+      "name": "원전어촌계 (강민)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000009",
+      "name": "원전어촌계 (순찬)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000001",
+      "name": "원전어촌계 (태진)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000010",
+      "name": "원전어촌계 (성용)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000025",
+      "name": "실리도 어촌계 (금양)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000006",
+      "name": "원전어촌계 (용마)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000002",
+      "name": "원전어촌계 (태양)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000012",
+      "name": "원전어촌계 (삼정)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000021",
+      "name": "실리도 어촌계 (선창2)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000015",
+      "name": "원전어촌계 (바다)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 30,000원/인당",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000008",
+      "name": "원전어촌계 (쌍둥이1)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000003",
+      "name": "원전어촌계 (천수)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000026",
+      "name": "시락어촌계낚시터(3동)",
+      "water_type": "sea",
+      "fee_text": "주간기준 150,000원/동당",
+      "person_fee_from_won": null,
+      "note": "단체·동 단위 요금"
+    },
+    {
+      "spot_id": "spot-202556701561000016",
+      "name": "원전어촌계 (대봉)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000020",
+      "name": "실리도 어촌계 (한마음1)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202556701561000018",
+      "name": "원전어촌계 (가고파)낚시터",
+      "water_type": "sea",
+      "fee_text": "주간기준 25,000원/인당",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202032800001000001",
+      "name": "동삼어촌계 유어장 낚시터",
+      "water_type": "sea",
+      "fee_text": "성인 25,000원, 어린이 15,000원  *낚시대 대어료 :5,000원",
+      "person_fee_from_won": 25000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202233200001000001",
+      "name": "부산실내바다낚시터",
+      "water_type": "sea",
+      "fee_text": "30,000원",
+      "person_fee_from_won": 30000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202033600001000002",
+      "name": "천성낚시터",
+      "water_type": "sea",
+      "fee_text": "문의",
+      "person_fee_from_won": null,
+      "note": "문의"
+    },
+    {
+      "spot_id": "spot-202033600001000001",
+      "name": "제일낚시터",
+      "water_type": "fresh",
+      "fee_text": "15,000원",
+      "person_fee_from_won": 15000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202134000001000002",
+      "name": "용소사계절",
+      "water_type": "fresh",
+      "fee_text": "10,000원",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202134000001000003",
+      "name": "이오피쉬",
+      "water_type": "sea",
+      "fee_text": "70,000원",
+      "person_fee_from_won": 70000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202134000001000001",
+      "name": "대원관광농원",
+      "water_type": "fresh",
+      "fee_text": "10,000원",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202036900001000001",
+      "name": "낚시의 신",
+      "water_type": "fresh",
+      "fee_text": "성인 12,000원 미성년 8,000원 커플 22,000원",
+      "person_fee_from_won": 12000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202537100001000002",
+      "name": "해적바다실내낚시터",
+      "water_type": "sea",
+      "fee_text": "2시간 35,000원, 3시간 40,000원, 6시간 65,000원",
+      "person_fee_from_won": 35000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202237200001000002",
+      "name": "당사해양낚시공원",
+      "water_type": "sea",
+      "fee_text": "1. 낚   시 : (성인)10,000원, (청소년) 5,000원 2. 입장료 : (성인) 1,000원, (청소년) 500원",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202137300001000002",
+      "name": "원실내낚시터",
+      "water_type": "fresh",
+      "fee_text": "35,000(2시간), 40,000원(3시간), 50,000원(4시간), 60,000(5시간)",
+      "person_fee_from_won": 35000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202137300001000001",
+      "name": "송정유료낚시터",
+      "water_type": "sea",
+      "fee_text": "가두리낚시 : 66,000원 생활 낚시 : 33,000원 체험낚시 : 10,000원 *초등학생 50%할인",
+      "person_fee_from_won": 10000,
+      "note": null
+    },
+    {
+      "spot_id": "spot-202537300001000001",
+      "name": "울산바다관광농원",
+      "water_type": "sea",
+      "fee_text": "70,000원/8시간",
+      "person_fee_from_won": 70000,
+      "note": null
+    }
+  ]
+}

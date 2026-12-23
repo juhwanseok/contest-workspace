@@ -1,0 +1,248 @@
+{
+  "selected": {
+    "metric": "haar_global_mad",
+    "metric_index": 0,
+    "clean_q99": 6.671710014343262,
+    "multiplier": 4.0,
+    "threshold": 26.686840057373047,
+    "clean_additional_correct_hold": 0.0,
+    "noise15_additional_correct_hold": 0.0,
+    "severe_new_error_capture": {
+      "noise_40": 0.9908675799086758,
+      "noise_60": 1.0
+    },
+    "condition_mean_additional_hold": 0.06084656084656084,
+    "cost_constraints_pass": true,
+    "all_calibration_targets_pass": true
+  },
+  "calibration_targets_pass": true,
+  "candidates": [
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 1.0,
+      "threshold": 6.671710014343262,
+      "clean_additional_correct_hold": 0.0034782608695652175,
+      "noise15_additional_correct_hold": 0.8633686690223793,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.2612433862433863,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 1.25,
+      "threshold": 8.339637517929077,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.8633686690223793,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.2447619047619048,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 1.5,
+      "threshold": 10.007565021514893,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.8386336866902238,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.22002645502645504,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 2.0,
+      "threshold": 13.343420028686523,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.7131919905771495,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.14111111111111113,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 2.5,
+      "threshold": 16.679275035858154,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.043580683156654886,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.10888888888888888,
+      "cost_constraints_pass": true,
+      "all_calibration_targets_pass": true
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 3.0,
+      "threshold": 20.015130043029785,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.0,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.10116402116402116,
+      "cost_constraints_pass": true,
+      "all_calibration_targets_pass": true
+    },
+    {
+      "metric": "haar_global_mad",
+      "metric_index": 0,
+      "clean_q99": 6.671710014343262,
+      "multiplier": 4.0,
+      "threshold": 26.686840057373047,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.0,
+      "severe_new_error_capture": {
+        "noise_40": 0.9908675799086758,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.06084656084656084,
+      "cost_constraints_pass": true,
+      "all_calibration_targets_pass": true
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 1.0,
+      "threshold": 5.745083808898926,
+      "clean_additional_correct_hold": 0.0034782608695652175,
+      "noise15_additional_correct_hold": 0.8633686690223793,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.26603174603174606,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 1.25,
+      "threshold": 7.181354761123657,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.8633686690223793,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.24216931216931217,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 1.5,
+      "threshold": 8.617625713348389,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.8127208480565371,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.2362962962962963,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 2.0,
+      "threshold": 11.490167617797852,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.7167255594817432,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.141984126984127,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 2.5,
+      "threshold": 14.362709522247314,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.6866902237926973,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.13394179894179892,
+      "cost_constraints_pass": false,
+      "all_calibration_targets_pass": false
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 3.0,
+      "threshold": 17.235251426696777,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.0,
+      "severe_new_error_capture": {
+        "noise_40": 1.0,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.1003968253968254,
+      "cost_constraints_pass": true,
+      "all_calibration_targets_pass": true
+    },
+    {
+      "metric": "haar_patch_q25_mad",
+      "metric_index": 1,
+      "clean_q99": 5.745083808898926,
+      "multiplier": 4.0,
+      "threshold": 22.980335235595703,
+      "clean_additional_correct_hold": 0.0,
+      "noise15_additional_correct_hold": 0.0,
+      "severe_new_error_capture": {
+        "noise_40": 0.9817351598173516,
+        "noise_60": 1.0
+      },
+      "condition_mean_additional_hold": 0.08626984126984126,
+      "cost_constraints_pass": true,
+      "all_calibration_targets_pass": true
+    }
+  ],
+  "frozen_at": "2026-10-05T06:39:19.107098+00:00",
+  "selection_inputs": "calibration600 only; no test inference available",
+  "held_when": "existing_hold OR haar_global_mad > 26.6868400574"
+}

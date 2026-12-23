@@ -1,0 +1,41 @@
+{
+  "methods": [
+    "identity",
+    "gamma_0.5",
+    "gamma_0.7",
+    "percentile",
+    "clahe",
+    "bilateral",
+    "median3",
+    "unsharp"
+  ],
+  "features": [
+    "mean",
+    "std",
+    "p10",
+    "p90",
+    "dark_fraction",
+    "saturated_fraction",
+    "normalized_laplacian",
+    "diagonal_residual"
+  ],
+  "minimum_expected_gain": 0.02,
+  "nodes": [
+    {
+      "left": -1,
+      "right": -1,
+      "feature": -2,
+      "threshold": -2.0,
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

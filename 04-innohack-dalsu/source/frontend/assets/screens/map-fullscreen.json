@@ -1,0 +1,22 @@
+
+{"id":"54:855","name":"사진 지도 · 전체 화면","box":[2580,3580,390,800],"fill":4294967295,"clip":true,"children":[
+{"id":"54:856","name":"시스템 상태바","box":[0,0,390,48],"fill":4294967295,"children":[
+{"id":"I54:856;36:308","name":"9:41","box":[20,12.5,32,23],"fill":4279638818,"text":"9:41","size":15,"weight":"Bold","align":"LEFT","line":23},
+{"id":"I54:856;36:309","name":"네트워크와 배터리","box":[300,15,70,18],"clip":true,"art":"01-네트워크와-배터리.png"}]},
+{"id":"54:869","name":"해운대 미포 · 전체 지도","box":[0,48,390,752],"clip":true,"children":[
+{"id":"54:870","name":"사진 지도 제목","box":[20,16,91,44],"fill":4294967295,"radius":16,"clip":true,"children":[
+{"id":"53:931","name":"Frame 2","box":[0,9,91,26],"children":[
+{"id":"54:871","name":"사진 지도","box":[12,0,67,26],"fill":4279638818,"text":"사진 지도","size":17,"weight":"Bold","align":"LEFT","line":26}]}]},
+{"id":"54:892","name":"전체 화면 닫기","box":[322,14,48,48],"fill":4294967295,"radius":16,"target":"back","children":[
+{"id":"I54:892;54:888","name":"닫기","box":[13,13,22,22],"clip":true,"art":"65-닫기.png"}]},
+{"id":"54:872","name":"첫 낚시 기록","box":[132,320,125,42],"fill":4294967295,"radius":16,"children":[
+{"id":"53:929","name":"Frame 1","box":[13,10,99,22],"children":[
+{"id":"54:874","name":"장소 유형","box":[0,0,22,22],"clip":true,"children":[
+{"id":"54:875","name":"Group","box":[2,4,20,16],"art":"43-Group.png"}]},
+{"id":"54:873","name":"●   첫 낚시 기록","box":[28,0,71,22],"fill":4279638818,"text":"첫 낚시 기록","size":14,"weight":"Bold","align":"LEFT","line":22}]},
+{"id":"54:879","name":"위치 꼬리","box":[55.5,41,14,8],"clip":true,"art":"66-위치-꼬리.png"},
+{"id":"54:881","name":"선택 좌표","box":[57.5,50,10,10],"clip":true,"art":"67-선택-좌표.png"}]},
+{"id":"54:883","name":"지도 출처","box":[194,712,176,24],"fill":4294967295,"radius":16,"clip":true,"children":[
+{"id":"I54:883;35:509","name":"© OpenStreet","box":[0,0,176,20],"children":[
+{"id":"I54:883;35:510","name":"© OpenStreetMap contributors 영역","box":[0,3,176,17],"children":[
+{"id":"I54:883;19:53","name":"© OpenStreetMap contributors","box":[6,0,162,17],"fill":4281616216,"text":"© OpenStreetMap contributors","size":11,"weight":"Medium","align":"LEFT","line":17}]}]}]}],"art":"64-해운대-미포-전체-지도.png"}]}

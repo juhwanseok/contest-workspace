@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+# 어종 분류 모델. NVIDIA GPU가 있으면 CUDA 버전을 먼저 설치한다 (README 참고):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+timm
+pillow
+# 누끼(배경 제거). CPU용 onnxruntime 포함. GPU로 돌리려면 rembg[gpu]
+rembg[cpu]

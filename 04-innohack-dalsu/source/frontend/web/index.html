@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="동남권 여행객을 위한 낚시 장비 대여와 현장 가이드, 달수">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="달수">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>달수</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body style="margin:0;background:#f5f5f5">
+  <!-- 앱이 준비되는 동안 원본 배 움직임이 있는 달수 인트로 영상을 재생 -->
+  <div id="splash" style="position:fixed;inset:0;z-index:20;background:#2e64de">
+    <video id="splash-video" src="video/dalsu-splash-intro.mp4" autoplay muted playsinline preload="auto" poster="video/dalsu-splash-poster.png" aria-label="달수 인트로 영상" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#2e64de"></video>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      var splashVideo = document.getElementById('splash-video');
+      var flutterReady = false;
+      var splashFinished = !splashVideo;
+      var advanced = false;
+
+      function advanceWhenReady() {
+        if (advanced || !flutterReady || !splashFinished) return;
+        advanced = true;
+        if (splash) splash.remove();
+      }
+
+      function finishSplash() {
+        splashFinished = true;
+        advanceWhenReady();
+      }
+
+      if (splashVideo) {
+        splashVideo.muted = true; // iOS 자동재생 조건
+        splashVideo.addEventListener('ended', finishSplash, { once: true });
+        splashVideo.addEventListener('error', finishSplash, { once: true });
+        var splashPlayback = splashVideo.play();
+        if (splashPlayback && splashPlayback.catch) splashPlayback.catch(finishSplash);
+        setTimeout(finishSplash, 10000);
+      }
+
+      window.addEventListener('flutter-first-frame', function () {
+        flutterReady = true;
+        advanceWhenReady();
+      });
+    })();
+  </script>
+  <script>
+    // 인트로 영상이 먼저 받아져 바로 재생되도록, 앱 파일은 영상이 시작된 뒤(늦어도 1.5초 뒤) 받기 시작한다.
+    (function () {
+      var loaded = false;
+      function loadApp() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.src = 'flutter_bootstrap.js';
+        s.async = true;
+        document.body.appendChild(s);
+      }
+      var v = document.getElementById('splash-video');
+      if (v) {
+        v.addEventListener('playing', loadApp, { once: true });
+        v.addEventListener('error', loadApp, { once: true });
+      }
+      setTimeout(loadApp, 1500);
+    })();
+  </script>
+</body>
+</html>
+
